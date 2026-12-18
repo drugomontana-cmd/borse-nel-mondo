@@ -1,38 +1,38 @@
 {
-  "updated_at": "2026-12-17T18:08:10Z",
+  "updated_at": "2026-12-18T18:05:22Z",
   "source": "Yahoo Finance (conto economico annuale)",
   "per_eur": {
-    "USD": 1.0711,
-    "JPY": 172.65,
-    "CZK": 24.495,
-    "DKK": 7.4758,
-    "GBP": 0.83848,
-    "HUF": 365.68,
-    "PLN": 4.4565,
-    "RON": 5.3492,
-    "SEK": 11.3355,
-    "CHF": 0.9302,
+    "USD": 1.0704,
+    "JPY": 172.87,
+    "CZK": 24.5,
+    "DKK": 7.4756,
+    "GBP": 0.83648,
+    "HUF": 365.7,
+    "PLN": 4.4383,
+    "RON": 5.3497,
+    "SEK": 11.283,
+    "CHF": 0.9293,
     "ISK": 136.4,
-    "NOK": 10.76,
-    "TRY": 54.9552,
-    "AUD": 1.6631,
-    "BRL": 6.1274,
-    "CAD": 1.5465,
-    "CNY": 7.1818,
-    "HKD": 8.3904,
-    "IDR": 19759.17,
-    "ILS": 3.6033,
-    "INR": 98.864,
-    "KRW": 1440.18,
-    "MXN": 21.2684,
-    "MYR": 4.4799,
-    "NZD": 2.0071,
-    "PHP": 68.709,
-    "SGD": 1.3942,
-    "THB": 36.455,
-    "ZAR": 18.9361,
+    "NOK": 10.7,
+    "TRY": 55.0372,
+    "AUD": 1.6548,
+    "BRL": 6.0752,
+    "CAD": 1.5453,
+    "CNY": 7.1757,
+    "HKD": 8.3868,
+    "IDR": 19717.36,
+    "ILS": 3.5508,
+    "INR": 98.813,
+    "KRW": 1439.74,
+    "MXN": 21.3959,
+    "MYR": 4.4807,
+    "NZD": 1.9989,
+    "PHP": 68.66,
+    "SGD": 1.3933,
+    "THB": 36.608,
+    "ZAR": 18.9676,
     "EUR": 1.0,
-    "VND": 27903.0
+    "VND": 27795.0
   },
   "companies": {
     "india-reliance": {
@@ -41,33 +41,33 @@
         {
           "year": 2023,
           "period_end": "2023-03-31",
-          "revenue": 8778350000000.0,
+          "revenue": 8913110000000.0,
           "operating_income": 1020150000000.0,
           "net_income": 667020000000.0
         },
         {
           "year": 2024,
           "period_end": "2024-03-31",
-          "revenue": 9010640000000.0,
+          "revenue": 9144720000000.0,
           "operating_income": 1116660000000.0,
           "net_income": 696210000000.0
         },
         {
           "year": 2025,
           "period_end": "2025-03-31",
-          "revenue": 9646930000000.0,
+          "revenue": 9801360000000.0,
           "operating_income": 1124620000000.0,
           "net_income": 696480000000.0
         },
         {
           "year": 2026,
           "period_end": "2026-03-31",
-          "revenue": 10572190000000.0,
+          "revenue": 10756750000000.0,
           "operating_income": 1213770000000.0,
           "net_income": 807750000000.0
         }
       ],
-      "checked": "2026-12-17"
+      "checked": "2026-12-18"
     },
     "india-hdfcbank": {
       "currency": "INR",
@@ -101,7 +101,7 @@
           "net_income": 704793400000.0
         }
       ],
-      "checked": "2026-12-17"
+      "checked": "2026-12-18"
     },
     "india-infy": {
       "currency": "USD",
@@ -135,7 +135,7 @@
           "net_income": 3313000000.0
         }
       ],
-      "checked": "2026-12-17"
+      "checked": "2026-12-18"
     },
     "india-tcs": {
       "currency": "INR",
@@ -169,7 +169,7 @@
           "net_income": 492100000000.0
         }
       ],
-      "checked": "2026-12-17"
+      "checked": "2026-12-18"
     },
     "india-hindunilvr": {
       "currency": "INR",
@@ -177,33 +177,33 @@
         {
           "year": 2023,
           "period_end": "2023-03-31",
-          "revenue": 595490000000.0,
+          "revenue": 605800000000.0,
           "operating_income": 130100000000.0,
           "net_income": 101200000000.0
         },
         {
           "year": 2024,
           "period_end": "2024-03-31",
-          "revenue": 609660000000.0,
+          "revenue": 618960000000.0,
           "operating_income": 134470000000.0,
           "net_income": 102770000000.0
         },
         {
           "year": 2025,
           "period_end": "2025-03-31",
-          "revenue": 605730000000.0,
+          "revenue": 613280000000.0,
           "operating_income": 134530000000.0,
           "net_income": 106490000000.0
         },
         {
           "year": 2026,
           "period_end": "2026-03-31",
-          "revenue": 637630000000.0,
+          "revenue": 644680000000.0,
           "operating_income": 137210000000.0,
           "net_income": 150400000000.0
         }
       ],
-      "checked": "2026-12-17"
+      "checked": "2026-12-18"
     },
     "india-bhartiartl": {
       "currency": "INR",
@@ -237,7 +237,7 @@
           "net_income": 266952000000.0
         }
       ],
-      "checked": "2026-12-17"
+      "checked": "2026-12-18"
     },
     "india-drreddy": {
       "currency": "INR",
@@ -271,7 +271,7 @@
           "net_income": 42850000000.0
         }
       ],
-      "checked": "2026-12-17"
+      "checked": "2026-12-18"
     },
     "india-irctc": {
       "currency": "INR",
@@ -279,33 +279,33 @@
         {
           "year": 2023,
           "period_end": "2023-03-31",
-          "revenue": 35407641000.0,
+          "revenue": 35414729000.0,
           "operating_income": 12501811000.0,
           "net_income": 10058811000.0
         },
         {
           "year": 2024,
           "period_end": "2024-03-31",
-          "revenue": 42597961000.0,
+          "revenue": 42602135000.0,
           "operating_income": 14168032000.0,
           "net_income": 11110773000.0
         },
         {
           "year": 2025,
           "period_end": "2025-03-31",
-          "revenue": 46742742000.0,
+          "revenue": 46747710000.0,
           "operating_income": 15047345000.0,
           "net_income": 13149275000.0
         },
         {
           "year": 2026,
           "period_end": "2026-03-31",
-          "revenue": 52143633000.0,
+          "revenue": 52148631000.0,
           "operating_income": 16273519000.0,
           "net_income": 13934547000.0
         }
       ],
-      "checked": "2026-12-17"
+      "checked": "2026-12-18"
     },
     "thailandia-ptt": {
       "currency": "THB",
@@ -313,33 +313,33 @@
         {
           "year": 2022,
           "period_end": "2022-12-31",
-          "revenue": 3335318000000.0,
+          "revenue": 3367202701454.0,
           "operating_income": 288745487016.0,
           "net_income": 91391101037.0
         },
         {
           "year": 2023,
           "period_end": "2023-12-31",
-          "revenue": 3141242000000.0,
+          "revenue": 3144883584066.0,
           "operating_income": 231237328205.0,
           "net_income": 112023880947.0
         },
         {
           "year": 2024,
           "period_end": "2024-12-31",
-          "revenue": 3086312000000.0,
+          "revenue": 3090453391180.0,
           "operating_income": 177939157864.0,
           "net_income": 90072026202.0
         },
         {
           "year": 2025,
           "period_end": "2025-12-31",
-          "revenue": 2654762000000.0,
+          "revenue": 2662144872754.0,
           "operating_income": 134839151783.0,
           "net_income": 89355520582.0
         }
       ],
-      "checked": "2026-12-17"
+      "checked": "2026-12-18"
     },
     "thailandia-cpall": {
       "currency": "THB",
@@ -347,33 +347,33 @@
         {
           "year": 2022,
           "period_end": "2022-12-31",
-          "revenue": 829098775483.0,
+          "revenue": 852605218842.0,
           "operating_income": 35808064006.0,
           "net_income": 12493000000.0
         },
         {
           "year": 2023,
           "period_end": "2023-12-31",
-          "revenue": 895280953729.0,
+          "revenue": 921187099370.0,
           "operating_income": 41451458528.0,
           "net_income": 18022000000.0
         },
         {
           "year": 2024,
           "period_end": "2024-12-31",
-          "revenue": 958997820330.0,
+          "revenue": 987793941427.0,
           "operating_income": 50064172831.0,
           "net_income": 24885000000.0
         },
         {
           "year": 2025,
           "period_end": "2025-12-31",
-          "revenue": 990662609397.0,
+          "revenue": 1022142846310.0,
           "operating_income": 52763682055.0,
           "net_income": 27746000000.0
         }
       ],
-      "checked": "2026-12-17"
+      "checked": "2026-12-18"
     },
     "thailandia-aot": {
       "currency": "THB",
@@ -381,33 +381,33 @@
         {
           "year": 2022,
           "period_end": "2022-09-30",
-          "revenue": 16560023141.0,
+          "revenue": 17891857896.0,
           "operating_income": -11115382408.0,
           "net_income": -11087867188.0
         },
         {
           "year": 2023,
           "period_end": "2023-09-30",
-          "revenue": 48140915135.0,
+          "revenue": 48445503319.0,
           "operating_income": 14600304068.0,
           "net_income": 8790867556.0
         },
         {
           "year": 2024,
           "period_end": "2024-09-30",
-          "revenue": 67121304860.0,
+          "revenue": 67827796782.0,
           "operating_income": 27499684427.0,
           "net_income": 19182394248.0
         },
         {
           "year": 2025,
           "period_end": "2025-09-30",
-          "revenue": 66679386770.0,
+          "revenue": 68586382116.0,
           "operating_income": 25373936421.0,
           "net_income": 18125205627.0
         }
       ],
-      "checked": "2026-12-17"
+      "checked": "2026-12-18"
     },
     "thailandia-advanc": {
       "currency": "THB",
@@ -441,7 +441,7 @@
           "net_income": 47885901716.0
         }
       ],
-      "checked": "2026-12-17"
+      "checked": "2026-12-18"
     },
     "thailandia-bdms": {
       "currency": "THB",
@@ -449,33 +449,33 @@
         {
           "year": 2022,
           "period_end": "2022-12-31",
-          "revenue": 91933634602.0,
+          "revenue": 92975753839.0,
           "operating_income": 16983699902.0,
           "net_income": 12606202636.0
         },
         {
           "year": 2023,
           "period_end": "2023-12-31",
-          "revenue": 100852576166.0,
+          "revenue": 102153794826.0,
           "operating_income": 18892318906.0,
           "net_income": 14357742503.0
         },
         {
           "year": 2024,
           "period_end": "2024-12-31",
-          "revenue": 107867220683.0,
+          "revenue": 109412807593.0,
           "operating_income": 20452160271.0,
           "net_income": 15987009991.0
         },
         {
           "year": 2025,
           "period_end": "2025-12-31",
-          "revenue": 111507275082.0,
+          "revenue": 113272482246.0,
           "operating_income": 20161846320.0,
           "net_income": 15848215386.0
         }
       ],
-      "checked": "2026-12-17"
+      "checked": "2026-12-18"
     },
     "thailandia-kbank": {
       "currency": "THB",
@@ -509,41 +509,48 @@
           "net_income": 49564772000.0
         }
       ],
-      "checked": "2026-12-17"
+      "checked": "2026-12-18"
     },
     "thailandia-delta": {
       "currency": "THB",
       "years": [
         {
+          "year": 2021,
+          "period_end": "2021-12-31",
+          "revenue": 85778301596.0,
+          "operating_income": null,
+          "net_income": null
+        },
+        {
           "year": 2022,
           "period_end": "2022-12-31",
-          "revenue": 118557966685.0,
+          "revenue": 119885194125.0,
           "operating_income": 14916008326.0,
           "net_income": 15344546582.0
         },
         {
           "year": 2023,
           "period_end": "2023-12-31",
-          "revenue": 146371348263.0,
+          "revenue": 148166996484.0,
           "operating_income": 18200505372.0,
           "net_income": 18422539989.0
         },
         {
           "year": 2024,
           "period_end": "2024-12-31",
-          "revenue": 164732742495.0,
+          "revenue": 166737276663.0,
           "operating_income": 18672270564.0,
           "net_income": 18938579925.0
         },
         {
           "year": 2025,
           "period_end": "2025-12-31",
-          "revenue": 198153416583.0,
+          "revenue": null,
           "operating_income": 26960397752.0,
           "net_income": 24814323593.0
         }
       ],
-      "checked": "2026-12-17"
+      "checked": "2026-12-18"
     },
     "thailandia-bh": {
       "currency": "THB",
@@ -551,33 +558,33 @@
         {
           "year": 2022,
           "period_end": "2022-12-31",
-          "revenue": 20720563655.0,
+          "revenue": 20907532836.0,
           "operating_income": 6010328653.0,
           "net_income": 4938221850.0
         },
         {
           "year": 2023,
           "period_end": "2023-12-31",
-          "revenue": 25376158560.0,
+          "revenue": 25574975640.0,
           "operating_income": 8471942024.0,
           "net_income": 7006450979.0
         },
         {
           "year": 2024,
           "period_end": "2024-12-31",
-          "revenue": 25717577317.0,
+          "revenue": 25862449937.0,
           "operating_income": 9188069920.0,
           "net_income": 7774725876.0
         },
         {
           "year": 2025,
           "period_end": "2025-12-31",
-          "revenue": 25215051097.0,
+          "revenue": 25448911126.0,
           "operating_income": 9096036873.0,
           "net_income": 7511763437.0
         }
       ],
-      "checked": "2026-12-17"
+      "checked": "2026-12-18"
     },
     "vietnam-vnm": {
       "currency": "VND",
@@ -611,7 +618,7 @@
           "net_income": 8417384067829.0
         }
       ],
-      "checked": "2026-12-17"
+      "checked": "2026-12-18"
     },
     "vietnam-fpt": {
       "currency": "VND",
@@ -645,7 +652,7 @@
           "net_income": 8865959921832.0
         }
       ],
-      "checked": "2026-12-17"
+      "checked": "2026-12-18"
     },
     "vietnam-vcb": {
       "currency": "VND",
@@ -679,7 +686,7 @@
           "net_income": 32201852000000.0
         }
       ],
-      "checked": "2026-12-17"
+      "checked": "2026-12-18"
     },
     "vietnam-hpg": {
       "currency": "VND",
@@ -713,7 +720,7 @@
           "net_income": 15144110526099.0
         }
       ],
-      "checked": "2026-12-17"
+      "checked": "2026-12-18"
     },
     "vietnam-mwg": {
       "currency": "VND",
@@ -747,7 +754,7 @@
           "net_income": 7033730770169.0
         }
       ],
-      "checked": "2026-12-17"
+      "checked": "2026-12-18"
     },
     "vietnam-msn": {
       "currency": "VND",
@@ -781,7 +788,7 @@
           "net_income": 4108306000000.0
         }
       ],
-      "checked": "2026-12-17"
+      "checked": "2026-12-18"
     },
     "vietnam-vic": {
       "currency": "VND",
@@ -815,7 +822,7 @@
           "net_income": 10685191000000.0
         }
       ],
-      "checked": "2026-12-17"
+      "checked": "2026-12-18"
     },
     "vietnam-pnj": {
       "currency": "VND",
@@ -849,7 +856,7 @@
           "net_income": 2591816462890.0
         }
       ],
-      "checked": "2026-12-17"
+      "checked": "2026-12-18"
     },
     "polonia-pko": {
       "currency": "PLN",
@@ -883,7 +890,7 @@
           "net_income": 10682000000.0
         }
       ],
-      "checked": "2026-12-17"
+      "checked": "2026-12-18"
     },
     "polonia-pkn": {
       "currency": "PLN",
@@ -917,7 +924,7 @@
           "net_income": 2531000000.0
         }
       ],
-      "checked": "2026-12-17"
+      "checked": "2026-12-18"
     },
     "polonia-dnp": {
       "currency": "PLN",
@@ -951,7 +958,7 @@
           "net_income": 1558360000.0
         }
       ],
-      "checked": "2026-12-17"
+      "checked": "2026-12-18"
     },
     "polonia-cdr": {
       "currency": "PLN",
@@ -985,7 +992,7 @@
           "net_income": 594708000.0
         }
       ],
-      "checked": "2026-12-17"
+      "checked": "2026-12-18"
     },
     "polonia-lpp": {
       "currency": "PLN",
@@ -1019,7 +1026,7 @@
           "net_income": 1500000000.0
         }
       ],
-      "checked": "2026-12-17"
+      "checked": "2026-12-18"
     },
     "polonia-ale": {
       "currency": "PLN",
@@ -1048,12 +1055,12 @@
         {
           "year": 2025,
           "period_end": "2025-12-31",
-          "revenue": 11458200000.0,
+          "revenue": 11458100000.0,
           "operating_income": 2161500000.0,
           "net_income": 1517100000.0
         }
       ],
-      "checked": "2026-12-17"
+      "checked": "2026-12-18"
     },
     "polonia-kgh": {
       "currency": "PLN",
@@ -1087,7 +1094,7 @@
           "net_income": 3687000000.0
         }
       ],
-      "checked": "2026-12-17"
+      "checked": "2026-12-18"
     },
     "polonia-txt": {
       "currency": "PLN",
@@ -1121,7 +1128,7 @@
           "net_income": 116608000.0
         }
       ],
-      "checked": "2026-12-17"
+      "checked": "2026-12-18"
     },
     "brasile-petr4": {
       "currency": "USD",
@@ -1155,7 +1162,7 @@
           "net_income": 19634000000.0
         }
       ],
-      "checked": "2026-12-17"
+      "checked": "2026-12-18"
     },
     "brasile-vale3": {
       "currency": "BRL",
@@ -1163,14 +1170,14 @@
         {
           "year": 2022,
           "period_end": "2022-12-31",
-          "revenue": 43314000000.0,
+          "revenue": 43839000000.0,
           "operating_income": 17795000000.0,
           "net_income": 18788000000.0
         },
         {
           "year": 2023,
           "period_end": "2023-12-31",
-          "revenue": 41648000000.0,
+          "revenue": 41784000000.0,
           "operating_income": 15859000000.0,
           "net_income": 7983000000.0
         },
@@ -1189,7 +1196,7 @@
           "net_income": 2352000000.0
         }
       ],
-      "checked": "2026-12-17"
+      "checked": "2026-12-18"
     },
     "brasile-itub4": {
       "currency": "BRL",
@@ -1197,33 +1204,33 @@
         {
           "year": 2022,
           "period_end": "2022-12-31",
-          "revenue": 136376000000.0,
+          "revenue": 142279000000.0,
           "operating_income": null,
           "net_income": 29207000000.0
         },
         {
           "year": 2023,
           "period_end": "2023-12-31",
-          "revenue": 148380000000.0,
+          "revenue": 154971000000.0,
           "operating_income": null,
           "net_income": 33105000000.0
         },
         {
           "year": 2024,
           "period_end": "2024-12-31",
-          "revenue": 158568000000.0,
+          "revenue": 168050000000.0,
           "operating_income": null,
           "net_income": 41085000000.0
         },
         {
           "year": 2025,
           "period_end": "2025-12-31",
-          "revenue": 165243000000.0,
+          "revenue": 167780000000.0,
           "operating_income": null,
           "net_income": 44857000000.0
         }
       ],
-      "checked": "2026-12-17"
+      "checked": "2026-12-18"
     },
     "brasile-wege3": {
       "currency": "BRL",
@@ -1257,7 +1264,7 @@
           "net_income": 6376219000.0
         }
       ],
-      "checked": "2026-12-17"
+      "checked": "2026-12-18"
     },
     "brasile-abev3": {
       "currency": "BRL",
@@ -1265,33 +1272,33 @@
         {
           "year": 2022,
           "period_end": "2022-12-31",
-          "revenue": 125907200000.0,
+          "revenue": 79708800000.0,
           "operating_income": 17402700000.0,
           "net_income": 14457900000.0
         },
         {
           "year": 2023,
           "period_end": "2023-12-31",
-          "revenue": 120117700000.0,
+          "revenue": 79736900000.0,
           "operating_income": 18772700000.0,
           "net_income": 14501900000.0
         },
         {
           "year": 2024,
           "period_end": "2024-12-31",
-          "revenue": 134130900000.0,
+          "revenue": 89452700000.0,
           "operating_income": 21506800000.0,
           "net_income": 14437200000.0
         },
         {
           "year": 2025,
           "period_end": "2025-12-31",
-          "revenue": 131352700000.0,
+          "revenue": 88242500000.0,
           "operating_income": 22322600000.0,
           "net_income": 15503400000.0
         }
       ],
-      "checked": "2026-12-17"
+      "checked": "2026-12-18"
     },
     "brasile-embj3": {
       "currency": "USD",
@@ -1325,7 +1332,7 @@
           "net_income": 351900000.0
         }
       ],
-      "checked": "2026-12-17"
+      "checked": "2026-12-18"
     },
     "brasile-rent3": {
       "currency": "BRL",
@@ -1359,7 +1366,7 @@
           "net_income": 1875473000.0
         }
       ],
-      "checked": "2026-12-17"
+      "checked": "2026-12-18"
     },
     "brasile-mglu3": {
       "currency": "BRL",
@@ -1393,7 +1400,7 @@
           "net_income": 204603000.0
         }
       ],
-      "checked": "2026-12-17"
+      "checked": "2026-12-18"
     },
     "india-icicibank": {
       "currency": "INR",
@@ -1427,7 +1434,7 @@
           "net_income": 542077028000.0
         }
       ],
-      "checked": "2026-12-17"
+      "checked": "2026-12-18"
     },
     "india-lt": {
       "currency": "INR",
@@ -1435,33 +1442,33 @@
         {
           "year": 2023,
           "period_end": "2023-03-31",
-          "revenue": 1816614200000.0,
+          "revenue": 1833407000000.0,
           "operating_income": 195014800000.0,
           "net_income": 104707200000.0
         },
         {
           "year": 2024,
           "period_end": "2024-03-31",
-          "revenue": 2191156900000.0,
+          "revenue": 2211129100000.0,
           "operating_income": 217310800000.0,
           "net_income": 130591100000.0
         },
         {
           "year": 2025,
           "period_end": "2025-03-31",
-          "revenue": 2542086500000.0,
+          "revenue": 2557344500000.0,
           "operating_income": 264779500000.0,
           "net_income": 150371100000.0
         },
         {
           "year": 2026,
           "period_end": "2026-03-31",
-          "revenue": 2842251900000.0,
+          "revenue": 2858743600000.0,
           "operating_income": 270705700000.0,
           "net_income": 160839900000.0
         }
       ],
-      "checked": "2026-12-17"
+      "checked": "2026-12-18"
     },
     "india-sunpharma": {
       "currency": "INR",
@@ -1469,33 +1476,33 @@
         {
           "year": 2023,
           "period_end": "2023-03-31",
-          "revenue": 432788700000.0,
+          "revenue": 438856800000.0,
           "operating_income": 92773600000.0,
           "net_income": 84735800000.0
         },
         {
           "year": 2024,
           "period_end": "2024-03-31",
-          "revenue": 477584500000.0,
+          "revenue": 484968500000.0,
           "operating_income": 104680300000.0,
           "net_income": 95763800000.0
         },
         {
           "year": 2025,
           "period_end": "2025-03-31",
-          "revenue": 520412500000.0,
+          "revenue": 525784400000.0,
           "operating_income": 125812000000.0,
           "net_income": 109290400000.0
         },
         {
           "year": 2026,
           "period_end": "2026-03-31",
-          "revenue": 582201100000.0,
+          "revenue": 584620400000.0,
           "operating_income": 135948200000.0,
           "net_income": 114794200000.0
         }
       ],
-      "checked": "2026-12-17"
+      "checked": "2026-12-18"
     },
     "india-dixon": {
       "currency": "INR",
@@ -1503,33 +1510,33 @@
         {
           "year": 2023,
           "period_end": "2023-03-31",
-          "revenue": 121733500000.0,
+          "revenue": 121920100000.0,
           "operating_income": 4072700000.0,
           "net_income": 2555200000.0
         },
         {
           "year": 2024,
           "period_end": "2024-03-31",
-          "revenue": 176139100000.0,
+          "revenue": 176909000000.0,
           "operating_income": 5421400000.0,
           "net_income": 3677500000.0
         },
         {
           "year": 2025,
           "period_end": "2025-03-31",
-          "revenue": 385932900000.0,
+          "revenue": 388601000000.0,
           "operating_income": 12675400000.0,
           "net_income": 10955400000.0
         },
         {
           "year": 2026,
           "period_end": "2026-03-31",
-          "revenue": 485373900000.0,
+          "revenue": 488728000000.0,
           "operating_income": 14743900000.0,
           "net_income": 14386400000.0
         }
       ],
-      "checked": "2026-12-17"
+      "checked": "2026-12-18"
     },
     "india-pageind": {
       "currency": "INR",
@@ -1537,33 +1544,33 @@
         {
           "year": 2023,
           "period_end": "2023-03-31",
-          "revenue": 46783390000.0,
+          "revenue": 47141930000.0,
           "operating_income": 7880120000.0,
           "net_income": 5712490000.0
         },
         {
           "year": 2024,
           "period_end": "2024-03-31",
-          "revenue": 45470940000.0,
+          "revenue": 45692310000.0,
           "operating_income": 7727310000.0,
           "net_income": 5691930000.0
         },
         {
           "year": 2025,
           "period_end": "2025-03-31",
-          "revenue": 49130560000.0,
+          "revenue": 49349090000.0,
           "operating_income": 9706950000.0,
           "net_income": 7291420000.0
         },
         {
           "year": 2026,
           "period_end": "2026-03-31",
-          "revenue": 52272560000.0,
+          "revenue": 52467760000.0,
           "operating_income": 10639290000.0,
           "net_income": 7638230000.0
         }
       ],
-      "checked": "2026-12-17"
+      "checked": "2026-12-18"
     },
     "india-jublfood": {
       "currency": "INR",
@@ -1571,33 +1578,33 @@
         {
           "year": 2023,
           "period_end": "2023-03-31",
-          "revenue": 51382680000.0,
+          "revenue": 51582470000.0,
           "operating_income": 6895970000.0,
           "net_income": 3532010000.0
         },
         {
           "year": 2024,
           "period_end": "2024-03-31",
-          "revenue": 55881490000.0,
+          "revenue": 56550860000.0,
           "operating_income": 5702920000.0,
           "net_income": 3993440000.0
         },
         {
           "year": 2025,
           "period_end": "2025-03-31",
-          "revenue": 76688840000.0,
+          "revenue": 81044890000.0,
           "operating_income": 8189450000.0,
           "net_income": 2107640000.0
         },
         {
           "year": 2026,
           "period_end": "2026-03-31",
-          "revenue": 89243980000.0,
+          "revenue": 95125060000.0,
           "operating_income": 9472900000.0,
           "net_income": 4284810000.0
         }
       ],
-      "checked": "2026-12-17"
+      "checked": "2026-12-18"
     },
     "india-lalpathlab": {
       "currency": "INR",
@@ -1605,33 +1612,33 @@
         {
           "year": 2023,
           "period_end": "2023-03-31",
-          "revenue": 20166430000.0,
+          "revenue": 20168820000.0,
           "operating_income": 3438750000.0,
           "net_income": 2388480000.0
         },
         {
           "year": 2024,
           "period_end": "2024-03-31",
-          "revenue": 22265020000.0,
+          "revenue": 22266410000.0,
           "operating_income": 4668730000.0,
           "net_income": 3577350000.0
         },
         {
           "year": 2025,
           "period_end": "2025-03-31",
-          "revenue": 24612220000.0,
+          "revenue": 24613950000.0,
           "operating_income": 8988460000.0,
           "net_income": 4871380000.0
         },
         {
           "year": 2026,
           "period_end": "2026-03-31",
-          "revenue": 27627650000.0,
+          "revenue": 27629110000.0,
           "operating_income": 10249520000.0,
           "net_income": 5047790000.0
         }
       ],
-      "checked": "2026-12-17"
+      "checked": "2026-12-18"
     },
     "india-kpittech": {
       "currency": "INR",
@@ -1665,7 +1672,7 @@
           "net_income": 6373390000.0
         }
       ],
-      "checked": "2026-12-17"
+      "checked": "2026-12-18"
     },
     "india-affle": {
       "currency": "INR",
@@ -1673,33 +1680,33 @@
         {
           "year": 2023,
           "period_end": "2023-03-31",
-          "revenue": 14334440000.0,
+          "revenue": 14339560000.0,
           "operating_income": 2394710000.0,
           "net_income": 2445890000.0
         },
         {
           "year": 2024,
           "period_end": "2024-03-31",
-          "revenue": 18420780000.0,
+          "revenue": 18428110000.0,
           "operating_income": 2889470000.0,
           "net_income": 2972690000.0
         },
         {
           "year": 2025,
           "period_end": "2025-03-31",
-          "revenue": 22654990000.0,
+          "revenue": 22663080000.0,
           "operating_income": 3891840000.0,
           "net_income": 3818690000.0
         },
         {
           "year": 2026,
           "period_end": "2026-03-31",
-          "revenue": 27086100000.0,
+          "revenue": 27093090000.0,
           "operating_income": 5038160000.0,
           "net_income": 4548510000.0
         }
       ],
-      "checked": "2026-12-17"
+      "checked": "2026-12-18"
     },
     "india-cdsl": {
       "currency": "INR",
@@ -1733,7 +1740,7 @@
           "net_income": 4561318000.0
         }
       ],
-      "checked": "2026-12-17"
+      "checked": "2026-12-18"
     },
     "india-kaynes": {
       "currency": "INR",
@@ -1767,7 +1774,7 @@
           "net_income": 3638900000.0
         }
       ],
-      "checked": "2026-12-17"
+      "checked": "2026-12-18"
     },
     "india-relaxo": {
       "currency": "INR",
@@ -1775,33 +1782,33 @@
         {
           "year": 2023,
           "period_end": "2023-03-31",
-          "revenue": 27641400000.0,
+          "revenue": 27827700000.0,
           "operating_income": 2157700000.0,
           "net_income": 1544700000.0
         },
         {
           "year": 2024,
           "period_end": "2024-03-31",
-          "revenue": 28936000000.0,
+          "revenue": 29140600000.0,
           "operating_income": 2591000000.0,
           "net_income": 2004700000.0
         },
         {
           "year": 2025,
           "period_end": "2025-03-31",
-          "revenue": 27761500000.0,
+          "revenue": 27896100000.0,
           "operating_income": 2276700000.0,
           "net_income": 1703300000.0
         },
         {
           "year": 2026,
           "period_end": "2026-03-31",
-          "revenue": 26902100000.0,
+          "revenue": 27021600000.0,
           "operating_income": 2257100000.0,
           "net_income": 1792700000.0
         }
       ],
-      "checked": "2026-12-17"
+      "checked": "2026-12-18"
     },
     "thailandia-gulf": {
       "currency": "THB",
@@ -1835,7 +1842,7 @@
           "net_income": 18170334000.0
         }
       ],
-      "checked": "2026-12-17"
+      "checked": "2026-12-18"
     },
     "thailandia-scb": {
       "currency": "THB",
@@ -1869,7 +1876,7 @@
           "net_income": 47487980000.0
         }
       ],
-      "checked": "2026-12-17"
+      "checked": "2026-12-18"
     },
     "thailandia-scc": {
       "currency": "THB",
@@ -1903,7 +1910,7 @@
           "net_income": 14075020000.0
         }
       ],
-      "checked": "2026-12-17"
+      "checked": "2026-12-18"
     },
     "thailandia-mint": {
       "currency": "THB",
@@ -1911,33 +1918,33 @@
         {
           "year": 2022,
           "period_end": "2022-12-31",
-          "revenue": 122029661735.0,
+          "revenue": 126306803678.0,
           "operating_income": 11410152225.0,
           "net_income": 2828000000.0
         },
         {
           "year": 2023,
           "period_end": "2023-12-31",
-          "revenue": 149339500637.0,
+          "revenue": 153049241555.0,
           "operating_income": 18193929682.0,
           "net_income": 3582000000.0
         },
         {
           "year": 2024,
           "period_end": "2024-12-31",
-          "revenue": 161352365951.0,
+          "revenue": 165362272186.0,
           "operating_income": 19372827748.0,
           "net_income": 6002000000.0
         },
         {
           "year": 2025,
           "period_end": "2025-12-31",
-          "revenue": 160618684533.0,
+          "revenue": 165804714070.0,
           "operating_income": 17654926493.0,
           "net_income": 7304000000.0
         }
       ],
-      "checked": "2026-12-17"
+      "checked": "2026-12-18"
     },
     "thailandia-hmpro": {
       "currency": "THB",
@@ -1945,33 +1952,33 @@
         {
           "year": 2022,
           "period_end": "2022-12-31",
-          "revenue": 66811468952.0,
+          "revenue": 69389430920.0,
           "operating_income": 8087614796.0,
           "net_income": 6217089265.0
         },
         {
           "year": 2023,
           "period_end": "2023-12-31",
-          "revenue": 70165542148.0,
+          "revenue": 72821770057.0,
           "operating_income": 8514753782.0,
           "net_income": 6441555861.0
         },
         {
           "year": 2024,
           "period_end": "2024-12-31",
-          "revenue": 69806386163.0,
+          "revenue": 72576516978.0,
           "operating_income": 8690687443.0,
           "net_income": 6503547261.0
         },
         {
           "year": 2025,
           "period_end": "2025-12-31",
-          "revenue": 67887595271.0,
+          "revenue": 70569774625.0,
           "operating_income": 8099718457.0,
           "net_income": 6011390871.0
         }
       ],
-      "checked": "2026-12-17"
+      "checked": "2026-12-18"
     },
     "thailandia-tu": {
       "currency": "THB",
@@ -2005,7 +2012,7 @@
           "net_income": 4609416000.0
         }
       ],
-      "checked": "2026-12-17"
+      "checked": "2026-12-18"
     },
     "thailandia-bch": {
       "currency": "THB",
@@ -2013,33 +2020,33 @@
         {
           "year": 2022,
           "period_end": "2022-12-31",
-          "revenue": 18894681059.0,
+          "revenue": 18910298900.0,
           "operating_income": 4192867351.0,
           "net_income": 3038908080.0
         },
         {
           "year": 2023,
           "period_end": "2023-12-31",
-          "revenue": 11803961543.0,
+          "revenue": 11829902121.0,
           "operating_income": 1959484324.0,
           "net_income": 1406357528.0
         },
         {
           "year": 2024,
           "period_end": "2024-12-31",
-          "revenue": 11793936843.0,
+          "revenue": 11832434498.0,
           "operating_income": 1710902283.0,
           "net_income": 1282371379.0
         },
         {
           "year": 2025,
           "period_end": "2025-12-31",
-          "revenue": 11984477406.0,
+          "revenue": 12025398009.0,
           "operating_income": 1812280944.0,
           "net_income": 1316360014.0
         }
       ],
-      "checked": "2026-12-17"
+      "checked": "2026-12-18"
     },
     "thailandia-com7": {
       "currency": "THB",
@@ -2047,33 +2054,33 @@
         {
           "year": 2022,
           "period_end": "2022-12-31",
-          "revenue": 62732613997.0,
+          "revenue": 62980551186.0,
           "operating_income": 3839798554.0,
           "net_income": 3037711715.0
         },
         {
           "year": 2023,
           "period_end": "2023-12-31",
-          "revenue": 69559452000.0,
+          "revenue": 69641671000.0,
           "operating_income": 3721403000.0,
           "net_income": 2857168000.0
         },
         {
           "year": 2024,
           "period_end": "2024-12-31",
-          "revenue": 79042955000.0,
+          "revenue": 79201977000.0,
           "operating_income": 4166657000.0,
           "net_income": 3323154000.0
         },
         {
           "year": 2025,
           "period_end": "2025-12-31",
-          "revenue": 87254554000.0,
+          "revenue": 87489379000.0,
           "operating_income": 5098643000.0,
           "net_income": 4063531000.0
         }
       ],
-      "checked": "2026-12-17"
+      "checked": "2026-12-18"
     },
     "thailandia-hana": {
       "currency": "THB",
@@ -2081,33 +2088,33 @@
         {
           "year": 2022,
           "period_end": "2022-12-31",
-          "revenue": 27167162849.0,
+          "revenue": 27655507375.0,
           "operating_income": 2422248217.0,
           "net_income": 2102071405.0
         },
         {
           "year": 2023,
           "period_end": "2023-12-31",
-          "revenue": 26152116286.0,
+          "revenue": 26632149035.0,
           "operating_income": 1787499023.0,
           "net_income": 1760567321.0
         },
         {
           "year": 2024,
           "period_end": "2024-12-31",
-          "revenue": 24801339649.0,
+          "revenue": 25452891840.0,
           "operating_income": 1144679677.0,
           "net_income": -633672107.0
         },
         {
           "year": 2025,
           "period_end": "2025-12-31",
-          "revenue": 20563406965.0,
+          "revenue": 21231103716.0,
           "operating_income": 700607248.0,
           "net_income": 670398931.0
         }
       ],
-      "checked": "2026-12-17"
+      "checked": "2026-12-18"
     },
     "thailandia-cbg": {
       "currency": "THB",
@@ -2115,33 +2122,33 @@
         {
           "year": 2022,
           "period_end": "2022-12-31",
-          "revenue": 19215093458.0,
+          "revenue": 19453823087.0,
           "operating_income": 2599444862.0,
           "net_income": 2286197543.0
         },
         {
           "year": 2023,
           "period_end": "2023-12-31",
-          "revenue": 18853095256.0,
+          "revenue": 19040904698.0,
           "operating_income": 2248948533.0,
           "net_income": 1924235245.0
         },
         {
           "year": 2024,
           "period_end": "2024-12-31",
-          "revenue": 20964479996.0,
+          "revenue": 21164863461.0,
           "operating_income": 3403256224.0,
           "net_income": 2842676257.0
         },
         {
           "year": 2025,
           "period_end": "2025-12-31",
-          "revenue": 22041839143.0,
+          "revenue": 22203672059.0,
           "operating_income": 3478289609.0,
           "net_income": 2319564016.0
         }
       ],
-      "checked": "2026-12-17"
+      "checked": "2026-12-18"
     },
     "thailandia-mtc": {
       "currency": "THB",
@@ -2149,33 +2156,33 @@
         {
           "year": 2022,
           "period_end": "2022-12-31",
-          "revenue": 16861761967.0,
+          "revenue": 20068488545.0,
           "operating_income": null,
           "net_income": 5093092196.0
         },
         {
           "year": 2023,
           "period_end": "2023-12-31",
-          "revenue": 19762625182.0,
+          "revenue": 24526176334.0,
           "operating_income": null,
           "net_income": 4906468019.0
         },
         {
           "year": 2024,
           "period_end": "2024-12-31",
-          "revenue": 21619400273.0,
+          "revenue": 27902281186.0,
           "operating_income": null,
           "net_income": 5867308463.0
         },
         {
           "year": 2025,
           "period_end": "2025-12-31",
-          "revenue": 23521306267.0,
+          "revenue": 30739249208.0,
           "operating_income": null,
           "net_income": 6723275308.0
         }
       ],
-      "checked": "2026-12-17"
+      "checked": "2026-12-18"
     },
     "thailandia-bem": {
       "currency": "THB",
@@ -2209,7 +2216,7 @@
           "net_income": 3780809937.0
         }
       ],
-      "checked": "2026-12-17"
+      "checked": "2026-12-18"
     },
     "vietnam-bid": {
       "currency": "VND",
@@ -2243,7 +2250,7 @@
           "net_income": 26457802000000.0
         }
       ],
-      "checked": "2026-12-17"
+      "checked": "2026-12-18"
     },
     "vietnam-tcb": {
       "currency": "VND",
@@ -2277,7 +2284,7 @@
           "net_income": 25254851000000.0
         }
       ],
-      "checked": "2026-12-17"
+      "checked": "2026-12-18"
     },
     "vietnam-vhm": {
       "currency": "VND",
@@ -2311,7 +2318,7 @@
           "net_income": 41895255000000.0
         }
       ],
-      "checked": "2026-12-17"
+      "checked": "2026-12-18"
     },
     "vietnam-vjc": {
       "currency": "VND",
@@ -2345,7 +2352,7 @@
           "net_income": 2122533969007.0
         }
       ],
-      "checked": "2026-12-17"
+      "checked": "2026-12-18"
     },
     "vietnam-sab": {
       "currency": "VND",
@@ -2374,12 +2381,12 @@
         {
           "year": 2025,
           "period_end": "2025-12-31",
-          "revenue": 25888192228121.0,
+          "revenue": 60814661139.0,
           "operating_income": 4294632063801.0,
           "net_income": 4423539822535.0
         }
       ],
-      "checked": "2026-12-17"
+      "checked": "2026-12-18"
     },
     "vietnam-gmd": {
       "currency": "VND",
@@ -2413,7 +2420,7 @@
           "net_income": 1615179439272.0
         }
       ],
-      "checked": "2026-12-17"
+      "checked": "2026-12-18"
     },
     "vietnam-ree": {
       "currency": "VND",
@@ -2447,7 +2454,7 @@
           "net_income": 2529125816261.0
         }
       ],
-      "checked": "2026-12-17"
+      "checked": "2026-12-18"
     },
     "vietnam-vhc": {
       "currency": "VND",
@@ -2481,7 +2488,7 @@
           "net_income": 1418266289706.0
         }
       ],
-      "checked": "2026-12-17"
+      "checked": "2026-12-18"
     },
     "vietnam-frt": {
       "currency": "VND",
@@ -2515,7 +2522,7 @@
           "net_income": 792420646891.0
         }
       ],
-      "checked": "2026-12-17"
+      "checked": "2026-12-18"
     },
     "vietnam-dgw": {
       "currency": "VND",
@@ -2549,7 +2556,7 @@
           "net_income": 547331236542.0
         }
       ],
-      "checked": "2026-12-17"
+      "checked": "2026-12-18"
     },
     "vietnam-imp": {
       "currency": "VND",
@@ -2583,7 +2590,7 @@
           "net_income": 304389283536.0
         }
       ],
-      "checked": "2026-12-17"
+      "checked": "2026-12-18"
     },
     "vietnam-nlg": {
       "currency": "VND",
@@ -2617,7 +2624,7 @@
           "net_income": 661303041282.0
         }
       ],
-      "checked": "2026-12-17"
+      "checked": "2026-12-18"
     },
     "polonia-pzu": {
       "currency": "PLN",
@@ -2651,7 +2658,7 @@
           "net_income": 6699000000.0
         }
       ],
-      "checked": "2026-12-17"
+      "checked": "2026-12-18"
     },
     "polonia-peo": {
       "currency": "PLN",
@@ -2685,7 +2692,7 @@
           "net_income": 7015000000.0
         }
       ],
-      "checked": "2026-12-17"
+      "checked": "2026-12-18"
     },
     "polonia-ebp": {
       "currency": "PLN",
@@ -2719,7 +2726,7 @@
           "net_income": 6478814000.0
         }
       ],
-      "checked": "2026-12-17"
+      "checked": "2026-12-18"
     },
     "polonia-bft": {
       "currency": "PLN",
@@ -2753,7 +2760,7 @@
           "net_income": 570850000.0
         }
       ],
-      "checked": "2026-12-17"
+      "checked": "2026-12-18"
     },
     "polonia-bdx": {
       "currency": "PLN",
@@ -2787,7 +2794,7 @@
           "net_income": 748014000.0
         }
       ],
-      "checked": "2026-12-17"
+      "checked": "2026-12-18"
     },
     "polonia-acp": {
       "currency": "PLN",
@@ -2821,7 +2828,7 @@
           "net_income": 1138700000.0
         }
       ],
-      "checked": "2026-12-17"
+      "checked": "2026-12-18"
     },
     "polonia-kru": {
       "currency": "PLN",
@@ -2855,7 +2862,7 @@
           "net_income": 1085008000.0
         }
       ],
-      "checked": "2026-12-17"
+      "checked": "2026-12-18"
     },
     "polonia-xtb": {
       "currency": "PLN",
@@ -2889,7 +2896,7 @@
           "net_income": 644194000.0
         }
       ],
-      "checked": "2026-12-17"
+      "checked": "2026-12-18"
     },
     "polonia-car": {
       "currency": "PLN",
@@ -2904,7 +2911,7 @@
         {
           "year": 2023,
           "period_end": "2023-12-31",
-          "revenue": 18030310000.0,
+          "revenue": 18030309000.0,
           "operating_income": 1049550000.0,
           "net_income": 700297000.0
         },
@@ -2923,7 +2930,7 @@
           "net_income": 806420000.0
         }
       ],
-      "checked": "2026-12-17"
+      "checked": "2026-12-18"
     },
     "polonia-apr": {
       "currency": "PLN",
@@ -2957,7 +2964,7 @@
           "net_income": 198932000.0
         }
       ],
-      "checked": "2026-12-17"
+      "checked": "2026-12-18"
     },
     "polonia-11b": {
       "currency": "PLN",
@@ -2991,7 +2998,7 @@
           "net_income": 6942666.0
         }
       ],
-      "checked": "2026-12-17"
+      "checked": "2026-12-18"
     },
     "polonia-gpp": {
       "currency": "PLN",
@@ -3025,7 +3032,7 @@
           "net_income": 238654000.0
         }
       ],
-      "checked": "2026-12-17"
+      "checked": "2026-12-18"
     },
     "brasile-bbas3": {
       "currency": "BRL",
@@ -3059,7 +3066,7 @@
           "net_income": 13698124000.0
         }
       ],
-      "checked": "2026-12-17"
+      "checked": "2026-12-18"
     },
     "brasile-bpac11": {
       "currency": "BRL",
@@ -3093,7 +3100,7 @@
           "net_income": 15947050000.0
         }
       ],
-      "checked": "2026-12-17"
+      "checked": "2026-12-18"
     },
     "brasile-b3sa3": {
       "currency": "BRL",
@@ -3101,33 +3108,33 @@
         {
           "year": 2022,
           "period_end": "2022-12-31",
-          "revenue": 9087218000.0,
+          "revenue": 9091713000.0,
           "operating_income": 5493732000.0,
           "net_income": 4226057000.0
         },
         {
           "year": 2023,
           "period_end": "2023-12-31",
-          "revenue": 8916867000.0,
+          "revenue": 8930025000.0,
           "operating_income": 5160013000.0,
           "net_income": 4131929000.0
         },
         {
           "year": 2024,
           "period_end": "2024-12-31",
-          "revenue": 9429069000.0,
+          "revenue": 9513468000.0,
           "operating_income": 6044745000.0,
           "net_income": 4576581000.0
         },
         {
           "year": 2025,
           "period_end": "2025-12-31",
-          "revenue": 10067381000.0,
+          "revenue": 10068227000.0,
           "operating_income": 6539094000.0,
           "net_income": 4585619000.0
         }
       ],
-      "checked": "2026-12-17"
+      "checked": "2026-12-18"
     },
     "brasile-suzb3": {
       "currency": "BRL",
@@ -3135,33 +3142,33 @@
         {
           "year": 2022,
           "period_end": "2022-12-31",
-          "revenue": 59550424000.0,
+          "revenue": 49830946000.0,
           "operating_income": 20894566000.0,
           "net_income": 23381617000.0
         },
         {
           "year": 2023,
           "period_end": "2023-12-31",
-          "revenue": 47601020000.0,
+          "revenue": 39755575000.0,
           "operating_income": 10744684000.0,
           "net_income": 14084848000.0
         },
         {
           "year": 2024,
           "period_end": "2024-12-31",
-          "revenue": 57017142000.0,
+          "revenue": 47403282000.0,
           "operating_income": 14585392000.0,
           "net_income": -7074198000.0
         },
         {
           "year": 2025,
           "period_end": "2025-12-31",
-          "revenue": 60463610000.0,
+          "revenue": 50115679000.0,
           "operating_income": 10082147000.0,
           "net_income": 13408189000.0
         }
       ],
-      "checked": "2026-12-17"
+      "checked": "2026-12-18"
     },
     "brasile-tots3": {
       "currency": "BRL",
@@ -3195,7 +3202,7 @@
           "net_income": 891741000.0
         }
       ],
-      "checked": "2026-12-17"
+      "checked": "2026-12-18"
     },
     "brasile-radl3": {
       "currency": "BRL",
@@ -3229,7 +3236,7 @@
           "net_income": 1296861000.0
         }
       ],
-      "checked": "2026-12-17"
+      "checked": "2026-12-18"
     },
     "brasile-lren3": {
       "currency": "BRL",
@@ -3263,7 +3270,7 @@
           "net_income": 1457566000.0
         }
       ],
-      "checked": "2026-12-17"
+      "checked": "2026-12-18"
     },
     "brasile-viva3": {
       "currency": "BRL",
@@ -3271,7 +3278,7 @@
         {
           "year": 2022,
           "period_end": "2022-12-31",
-          "revenue": 1843735000.0,
+          "revenue": 1843735089.0,
           "operating_income": 376261398.0,
           "net_income": 360854417.0
         },
@@ -3285,19 +3292,19 @@
         {
           "year": 2024,
           "period_end": "2024-12-31",
-          "revenue": 2305102000.0,
+          "revenue": 2577113000.0,
           "operating_income": 683127000.0,
           "net_income": 653394000.0
         },
         {
           "year": 2025,
           "period_end": "2025-12-31",
-          "revenue": 2692526000.0,
+          "revenue": 3026582000.0,
           "operating_income": 726705000.0,
           "net_income": 619502000.0
         }
       ],
-      "checked": "2026-12-17"
+      "checked": "2026-12-18"
     },
     "brasile-slce3": {
       "currency": "BRL",
@@ -3305,33 +3312,33 @@
         {
           "year": 2022,
           "period_end": "2022-12-31",
-          "revenue": 9518344000.0,
+          "revenue": 7373034000.0,
           "operating_income": 2470338000.0,
           "net_income": 1267459000.0
         },
         {
           "year": 2023,
           "period_end": "2023-12-31",
-          "revenue": 9122124000.0,
+          "revenue": 7230583000.0,
           "operating_income": 1888794000.0,
           "net_income": 895600000.0
         },
         {
           "year": 2024,
           "period_end": "2024-12-31",
-          "revenue": 7803627000.0,
+          "revenue": 6915764000.0,
           "operating_income": 1481661000.0,
           "net_income": 509410000.0
         },
         {
           "year": 2025,
           "period_end": "2025-12-31",
-          "revenue": 9759214000.0,
+          "revenue": 8553147000.0,
           "operating_income": 1887140000.0,
           "net_income": 555573000.0
         }
       ],
-      "checked": "2026-12-17"
+      "checked": "2026-12-18"
     },
     "brasile-flry3": {
       "currency": "BRL",
@@ -3365,7 +3372,7 @@
           "net_income": 612831000.0
         }
       ],
-      "checked": "2026-12-17"
+      "checked": "2026-12-18"
     },
     "brasile-intb3": {
       "currency": "BRL",
@@ -3399,7 +3406,7 @@
           "net_income": 482772000.0
         }
       ],
-      "checked": "2026-12-17"
+      "checked": "2026-12-18"
     },
     "brasile-grnd3": {
       "currency": "BRL",
@@ -3407,33 +3414,33 @@
         {
           "year": 2022,
           "period_end": "2022-12-31",
-          "revenue": 2336709000.0,
+          "revenue": 2512656000.0,
           "operating_income": 256868000.0,
           "net_income": 568027000.0
         },
         {
           "year": 2023,
           "period_end": "2023-12-31",
-          "revenue": 2234430000.0,
+          "revenue": 2433607000.0,
           "operating_income": 338185000.0,
           "net_income": 557671000.0
         },
         {
           "year": 2024,
           "period_end": "2024-12-31",
-          "revenue": 2426910000.0,
+          "revenue": 2628580000.0,
           "operating_income": 516384000.0,
           "net_income": 735236000.0
         },
         {
           "year": 2025,
           "period_end": "2025-12-31",
-          "revenue": 2395211000.0,
+          "revenue": 2584341000.0,
           "operating_income": 263692000.0,
           "net_income": 644808000.0
         }
       ],
-      "checked": "2026-12-17"
+      "checked": "2026-12-18"
     },
     "singapore-d05": {
       "currency": "SGD",
@@ -3467,7 +3474,7 @@
           "net_income": 10898000000.0
         }
       ],
-      "checked": "2026-12-17"
+      "checked": "2026-12-18"
     },
     "singapore-o39": {
       "currency": "SGD",
@@ -3501,7 +3508,7 @@
           "net_income": 7337000000.0
         }
       ],
-      "checked": "2026-12-17"
+      "checked": "2026-12-18"
     },
     "singapore-u11": {
       "currency": "SGD",
@@ -3535,7 +3542,7 @@
           "net_income": 4589000000.0
         }
       ],
-      "checked": "2026-12-17"
+      "checked": "2026-12-18"
     },
     "singapore-z74": {
       "currency": "SGD",
@@ -3569,7 +3576,7 @@
           "net_income": 5606100000.0
         }
       ],
-      "checked": "2026-12-17"
+      "checked": "2026-12-18"
     },
     "singapore-s63": {
       "currency": "SGD",
@@ -3603,7 +3610,7 @@
           "net_income": 462770000.0
         }
       ],
-      "checked": "2026-12-17"
+      "checked": "2026-12-18"
     },
     "singapore-s68": {
       "currency": "SGD",
@@ -3637,7 +3644,7 @@
           "net_income": 698411000.0
         }
       ],
-      "checked": "2026-12-17"
+      "checked": "2026-12-18"
     },
     "singapore-c6l": {
       "currency": "SGD",
@@ -3671,7 +3678,7 @@
           "net_income": 1184000000.0
         }
       ],
-      "checked": "2026-12-17"
+      "checked": "2026-12-18"
     },
     "singapore-bn4": {
       "currency": "SGD",
@@ -3705,7 +3712,7 @@
           "net_income": 788508000.0
         }
       ],
-      "checked": "2026-12-17"
+      "checked": "2026-12-18"
     },
     "singapore-f34": {
       "currency": "USD",
@@ -3739,7 +3746,7 @@
           "net_income": 1410872000.0
         }
       ],
-      "checked": "2026-12-17"
+      "checked": "2026-12-18"
     },
     "singapore-c38u": {
       "currency": "SGD",
@@ -3773,7 +3780,7 @@
           "net_income": 937287000.0
         }
       ],
-      "checked": "2026-12-17"
+      "checked": "2026-12-18"
     },
     "singapore-u96": {
       "currency": "SGD",
@@ -3807,7 +3814,7 @@
           "net_income": 984000000.0
         }
       ],
-      "checked": "2026-12-17"
+      "checked": "2026-12-18"
     },
     "singapore-g13": {
       "currency": "SGD",
@@ -3841,7 +3848,7 @@
           "net_income": 390346000.0
         }
       ],
-      "checked": "2026-12-17"
+      "checked": "2026-12-18"
     },
     "singapore-v03": {
       "currency": "SGD",
@@ -3849,7 +3856,7 @@
         {
           "year": 2022,
           "period_end": "2022-12-31",
-          "revenue": 3862673000.0,
+          "revenue": 3863721000.0,
           "operating_income": 434164000.0,
           "net_income": 369617000.0
         },
@@ -3863,19 +3870,19 @@
         {
           "year": 2024,
           "period_end": "2024-12-31",
-          "revenue": 2734236000.0,
+          "revenue": 2735927000.0,
           "operating_income": 260545000.0,
           "net_income": 245029000.0
         },
         {
           "year": 2025,
           "period_end": "2025-12-31",
-          "revenue": 2532204000.0,
+          "revenue": 2534517000.0,
           "operating_income": 243297000.0,
           "net_income": 226958000.0
         }
       ],
-      "checked": "2026-12-17"
+      "checked": "2026-12-18"
     },
     "singapore-c52": {
       "currency": "SGD",
@@ -3909,7 +3916,7 @@
           "net_income": 230300000.0
         }
       ],
-      "checked": "2026-12-17"
+      "checked": "2026-12-18"
     },
     "singapore-s58": {
       "currency": "SGD",
@@ -3943,7 +3950,7 @@
           "net_income": 285200000.0
         }
       ],
-      "checked": "2026-12-17"
+      "checked": "2026-12-18"
     },
     "singapore-c09": {
       "currency": "SGD",
@@ -3977,7 +3984,7 @@
           "net_income": 620276000.0
         }
       ],
-      "checked": "2026-12-17"
+      "checked": "2026-12-18"
     },
     "singapore-bs6": {
       "currency": "CNY",
@@ -4011,7 +4018,7 @@
           "net_income": 8637076000.0
         }
       ],
-      "checked": "2026-12-17"
+      "checked": "2026-12-18"
     },
     "singapore-ov8": {
       "currency": "SGD",
@@ -4045,7 +4052,7 @@
           "net_income": 149455000.0
         }
       ],
-      "checked": "2026-12-17"
+      "checked": "2026-12-18"
     },
     "singapore-aiy": {
       "currency": "SGD",
@@ -4079,7 +4086,7 @@
           "net_income": 100012571.0
         }
       ],
-      "checked": "2026-12-17"
+      "checked": "2026-12-18"
     },
     "singapore-bsl": {
       "currency": "SGD",
@@ -4113,7 +4120,7 @@
           "net_income": 70570000.0
         }
       ],
-      "checked": "2026-12-17"
+      "checked": "2026-12-18"
     },
     "sudafrica-npn": {
       "currency": "USD",
@@ -4147,7 +4154,7 @@
           "net_income": 4972000000.0
         }
       ],
-      "checked": "2026-12-17"
+      "checked": "2026-12-18"
     },
     "sudafrica-fsr": {
       "currency": "ZAR",
@@ -4181,7 +4188,7 @@
           "net_income": 35749000000.0
         }
       ],
-      "checked": "2026-12-17"
+      "checked": "2026-12-18"
     },
     "sudafrica-sbk": {
       "currency": "ZAR",
@@ -4215,7 +4222,7 @@
           "net_income": 49100000000.0
         }
       ],
-      "checked": "2026-12-17"
+      "checked": "2026-12-18"
     },
     "sudafrica-cpi": {
       "currency": "ZAR",
@@ -4249,7 +4256,7 @@
           "net_income": 16829275000.0
         }
       ],
-      "checked": "2026-12-17"
+      "checked": "2026-12-18"
     },
     "sudafrica-gfi": {
       "currency": "USD",
@@ -4283,7 +4290,7 @@
           "net_income": 3567400000.0
         }
       ],
-      "checked": "2026-12-17"
+      "checked": "2026-12-18"
     },
     "sudafrica-mtn": {
       "currency": "ZAR",
@@ -4317,7 +4324,7 @@
           "net_income": 20262000000.0
         }
       ],
-      "checked": "2026-12-17"
+      "checked": "2026-12-18"
     },
     "sudafrica-shp": {
       "currency": "ZAR",
@@ -4332,7 +4339,7 @@
         {
           "year": 2024,
           "period_end": "2024-06-30",
-          "revenue": 232088000000.0,
+          "revenue": 236328000000.0,
           "operating_income": 11677000000.0,
           "net_income": 6248000000.0
         },
@@ -4351,7 +4358,7 @@
           "net_income": 7945000000.0
         }
       ],
-      "checked": "2026-12-17"
+      "checked": "2026-12-18"
     },
     "sudafrica-slm": {
       "currency": "ZAR",
@@ -4385,7 +4392,7 @@
           "net_income": 15941000000.0
         }
       ],
-      "checked": "2026-12-17"
+      "checked": "2026-12-18"
     },
     "sudafrica-val": {
       "currency": "ZAR",
@@ -4419,7 +4426,7 @@
           "net_income": 15420000000.0
         }
       ],
-      "checked": "2026-12-17"
+      "checked": "2026-12-18"
     },
     "sudafrica-bid": {
       "currency": "ZAR",
@@ -4453,7 +4460,7 @@
           "net_income": 8948608000.0
         }
       ],
-      "checked": "2026-12-17"
+      "checked": "2026-12-18"
     },
     "sudafrica-cls": {
       "currency": "ZAR",
@@ -4461,7 +4468,7 @@
         {
           "year": 2022,
           "period_end": "2022-08-31",
-          "revenue": 39587142000.0,
+          "revenue": null,
           "operating_income": null,
           "net_income": 2638680000.0
         },
@@ -4480,6 +4487,13 @@
           "net_income": 2837057000.0
         },
         {
+          "year": 2025,
+          "period_end": "2025-08-31",
+          "revenue": 47828079000.0,
+          "operating_income": 4681705000.0,
+          "net_income": null
+        },
+        {
           "year": 2026,
           "period_end": "2026-08-31",
           "revenue": 50414003000.0,
@@ -4487,7 +4501,7 @@
           "net_income": 3318643000.0
         }
       ],
-      "checked": "2026-12-17"
+      "checked": "2026-12-18"
     },
     "sudafrica-mrp": {
       "currency": "ZAR",
@@ -4495,36 +4509,36 @@
         {
           "year": 2023,
           "period_end": "2023-03-31",
-          "revenue": 31840000000.0,
+          "revenue": 32853000000.0,
           "operating_income": 4092000000.0,
           "net_income": 3115000000.0
         },
         {
           "year": 2024,
           "period_end": "2024-03-31",
-          "revenue": 36884000000.0,
+          "revenue": 37944000000.0,
           "operating_income": 4408000000.0,
           "net_income": 3280000000.0
         },
         {
           "year": 2025,
           "period_end": "2025-03-31",
-          "revenue": 40715000000.0,
+          "revenue": 40933000000.0,
           "operating_income": 5780000000.0,
           "net_income": 3647000000.0
         },
         {
           "year": 2026,
           "period_end": "2026-03-31",
-          "revenue": 42399000000.0,
+          "revenue": 42654000000.0,
           "operating_income": 6028000000.0,
           "net_income": 3732000000.0
         }
       ],
-      "checked": "2026-12-17"
+      "checked": "2026-12-18"
     },
     "sudafrica-dsy": {
-      "currency": "ZAR",
+      "currency": null,
       "years": [
         {
           "year": 2023,
@@ -4555,10 +4569,10 @@
           "net_income": 13132000000.0
         }
       ],
-      "checked": "2026-12-17"
+      "checked": "2026-12-18"
     },
     "sudafrica-sol": {
-      "currency": "ZAR",
+      "currency": null,
       "years": [
         {
           "year": 2023,
@@ -4589,10 +4603,10 @@
           "net_income": 12149000000.0
         }
       ],
-      "checked": "2026-12-17"
+      "checked": "2026-12-18"
     },
     "sudafrica-bvt": {
-      "currency": "ZAR",
+      "currency": null,
       "years": [
         {
           "year": 2023,
@@ -4623,10 +4637,10 @@
           "net_income": 6145829000.0
         }
       ],
-      "checked": "2026-12-17"
+      "checked": "2026-12-18"
     },
     "sudafrica-apn": {
-      "currency": "ZAR",
+      "currency": null,
       "years": [
         {
           "year": 2023,
@@ -4657,15 +4671,15 @@
           "net_income": 2647000000.0
         }
       ],
-      "checked": "2026-12-17"
+      "checked": "2026-12-18"
     },
     "sudafrica-tbs": {
-      "currency": "ZAR",
+      "currency": null,
       "years": [
         {
           "year": 2022,
           "period_end": "2022-09-30",
-          "revenue": 34028900000.0,
+          "revenue": null,
           "operating_income": 3211900000.0,
           "net_income": 2864500000.0
         },
@@ -4689,24 +4703,31 @@
           "revenue": 34392000000.0,
           "operating_income": 3675000000.0,
           "net_income": 3817000000.0
+        },
+        {
+          "year": 2026,
+          "period_end": "2026-09-30",
+          "revenue": 34228000000.0,
+          "operating_income": null,
+          "net_income": null
         }
       ],
-      "checked": "2026-12-17"
+      "checked": "2026-12-18"
     },
     "sudafrica-pik": {
-      "currency": "ZAR",
+      "currency": null,
       "years": [
         {
           "year": 2023,
           "period_end": "2023-02-28",
-          "revenue": 106561800000.0,
+          "revenue": 109278200000.0,
           "operating_income": 2182200000.0,
           "net_income": 1169900000.0
         },
         {
           "year": 2024,
           "period_end": "2024-02-29",
-          "revenue": 112295000000.0,
+          "revenue": 115367000000.0,
           "operating_income": -2238000000.0,
           "net_income": -3301000000.0
         },
@@ -4725,49 +4746,49 @@
           "net_income": -728000000.0
         }
       ],
-      "checked": "2026-12-17"
+      "checked": "2026-12-18"
     },
     "sudafrica-whl": {
-      "currency": "ZAR",
+      "currency": null,
       "years": [
         {
           "year": 2023,
           "period_end": "2023-06-30",
-          "revenue": 72266000000.0,
+          "revenue": 72688000000.0,
           "operating_income": 6560000000.0,
           "net_income": 5074000000.0
         },
         {
           "year": 2024,
           "period_end": "2024-06-30",
-          "revenue": 76533000000.0,
+          "revenue": 77335000000.0,
           "operating_income": 5726000000.0,
           "net_income": 2593000000.0
         },
         {
           "year": 2025,
           "period_end": "2025-06-30",
-          "revenue": 79537000000.0,
+          "revenue": 80243000000.0,
           "operating_income": 4904000000.0,
           "net_income": 2443000000.0
         },
         {
           "year": 2026,
           "period_end": "2026-06-30",
-          "revenue": 82841000000.0,
+          "revenue": 83471000000.0,
           "operating_income": 5066000000.0,
           "net_income": 2319000000.0
         }
       ],
-      "checked": "2026-12-17"
+      "checked": "2026-12-18"
     },
     "sudafrica-pph": {
-      "currency": "ZAR",
+      "currency": null,
       "years": [
         {
           "year": 2022,
           "period_end": "2022-09-30",
-          "revenue": 81154000000.0,
+          "revenue": null,
           "operating_income": 8530000000.0,
           "net_income": 6114000000.0
         },
@@ -4788,15 +4809,22 @@
         {
           "year": 2025,
           "period_end": "2025-09-30",
-          "revenue": 95340000000.0,
+          "revenue": 94696000000.0,
           "operating_income": 13330000000.0,
           "net_income": 5638000000.0
+        },
+        {
+          "year": 2026,
+          "period_end": "2026-09-30",
+          "revenue": 105919000000.0,
+          "operating_income": null,
+          "net_income": null
         }
       ],
-      "checked": "2026-12-17"
+      "checked": "2026-12-18"
     },
     "australia-bhp": {
-      "currency": "USD",
+      "currency": null,
       "years": [
         {
           "year": 2023,
@@ -4827,10 +4855,10 @@
           "net_income": 9833000000.0
         }
       ],
-      "checked": "2026-12-17"
+      "checked": "2026-12-18"
     },
     "australia-cba": {
-      "currency": "AUD",
+      "currency": null,
       "years": [
         {
           "year": 2023,
@@ -4861,10 +4889,10 @@
           "net_income": 10866000000.0
         }
       ],
-      "checked": "2026-12-17"
+      "checked": "2026-12-18"
     },
     "australia-csl": {
-      "currency": "USD",
+      "currency": null,
       "years": [
         {
           "year": 2023,
@@ -4895,10 +4923,10 @@
           "net_income": -2579000000.0
         }
       ],
-      "checked": "2026-12-17"
+      "checked": "2026-12-18"
     },
     "australia-wbc": {
-      "currency": "AUD",
+      "currency": null,
       "years": [
         {
           "year": 2022,
@@ -4929,10 +4957,10 @@
           "net_income": 6806000000.0
         }
       ],
-      "checked": "2026-12-17"
+      "checked": "2026-12-18"
     },
     "australia-nab": {
-      "currency": "AUD",
+      "currency": null,
       "years": [
         {
           "year": 2022,
@@ -4963,10 +4991,10 @@
           "net_income": 6143000000.0
         }
       ],
-      "checked": "2026-12-17"
+      "checked": "2026-12-18"
     },
     "australia-anz": {
-      "currency": "AUD",
+      "currency": null,
       "years": [
         {
           "year": 2023,
@@ -4997,10 +5025,10 @@
           "net_income": 7270000000.0
         }
       ],
-      "checked": "2026-12-17"
+      "checked": "2026-12-18"
     },
     "australia-wes": {
-      "currency": "AUD",
+      "currency": null,
       "years": [
         {
           "year": 2023,
@@ -5031,10 +5059,10 @@
           "net_income": 2874000000.0
         }
       ],
-      "checked": "2026-12-17"
+      "checked": "2026-12-18"
     },
     "australia-mqg": {
-      "currency": "AUD",
+      "currency": null,
       "years": [
         {
           "year": 2023,
@@ -5065,10 +5093,10 @@
           "net_income": 4847000000.0
         }
       ],
-      "checked": "2026-12-17"
+      "checked": "2026-12-18"
     },
     "australia-wow": {
-      "currency": "AUD",
+      "currency": null,
       "years": [
         {
           "year": 2023,
@@ -5099,10 +5127,10 @@
           "net_income": 1138000000.0
         }
       ],
-      "checked": "2026-12-17"
+      "checked": "2026-12-18"
     },
     "australia-fmg": {
-      "currency": "USD",
+      "currency": null,
       "years": [
         {
           "year": 2023,
@@ -5133,10 +5161,10 @@
           "net_income": 2870000000.0
         }
       ],
-      "checked": "2026-12-17"
+      "checked": "2026-12-18"
     },
     "australia-jbh": {
-      "currency": "AUD",
+      "currency": null,
       "years": [
         {
           "year": 2023,
@@ -5167,10 +5195,10 @@
           "net_income": 489900000.0
         }
       ],
-      "checked": "2026-12-17"
+      "checked": "2026-12-18"
     },
     "australia-brg": {
-      "currency": "AUD",
+      "currency": null,
       "years": [
         {
           "year": 2023,
@@ -5201,10 +5229,10 @@
           "net_income": 138127000.0
         }
       ],
-      "checked": "2026-12-17"
+      "checked": "2026-12-18"
     },
     "australia-lyc": {
-      "currency": "AUD",
+      "currency": null,
       "years": [
         {
           "year": 2023,
@@ -5235,10 +5263,10 @@
           "net_income": 222352000.0
         }
       ],
-      "checked": "2026-12-17"
+      "checked": "2026-12-18"
     },
     "australia-qan": {
-      "currency": "AUD",
+      "currency": null,
       "years": [
         {
           "year": 2023,
@@ -5269,10 +5297,10 @@
           "net_income": 1289000000.0
         }
       ],
-      "checked": "2026-12-17"
+      "checked": "2026-12-18"
     },
     "australia-twe": {
-      "currency": "AUD",
+      "currency": null,
       "years": [
         {
           "year": 2023,
@@ -5303,10 +5331,10 @@
           "net_income": -1077800000.0
         }
       ],
-      "checked": "2026-12-17"
+      "checked": "2026-12-18"
     },
     "australia-dmp": {
-      "currency": "AUD",
+      "currency": null,
       "years": [
         {
           "year": 2023,
@@ -5337,10 +5365,10 @@
           "net_income": -134159000.0
         }
       ],
-      "checked": "2026-12-17"
+      "checked": "2026-12-18"
     },
     "australia-sek": {
-      "currency": "AUD",
+      "currency": null,
       "years": [
         {
           "year": 2023,
@@ -5371,10 +5399,10 @@
           "net_income": -371300000.0
         }
       ],
-      "checked": "2026-12-17"
+      "checked": "2026-12-18"
     },
     "australia-rhc": {
-      "currency": "AUD",
+      "currency": null,
       "years": [
         {
           "year": 2023,
@@ -5405,10 +5433,10 @@
           "net_income": 329200000.0
         }
       ],
-      "checked": "2026-12-17"
+      "checked": "2026-12-18"
     },
     "australia-pls": {
-      "currency": "AUD",
+      "currency": null,
       "years": [
         {
           "year": 2023,
@@ -5439,10 +5467,10 @@
           "net_income": 525761000.0
         }
       ],
-      "checked": "2026-12-17"
+      "checked": "2026-12-18"
     },
     "australia-flt": {
-      "currency": "AUD",
+      "currency": null,
       "years": [
         {
           "year": 2023,
@@ -5473,7 +5501,7 @@
           "net_income": 149174000.0
         }
       ],
-      "checked": "2026-12-17"
+      "checked": "2026-12-18"
     }
   }
 }
