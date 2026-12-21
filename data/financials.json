@@ -1,38 +1,38 @@
 {
-  "updated_at": "2026-12-18T18:05:22Z",
+  "updated_at": "2026-12-21T18:15:35Z",
   "source": "Yahoo Finance (conto economico annuale)",
   "per_eur": {
-    "USD": 1.0704,
-    "JPY": 172.87,
-    "CZK": 24.5,
-    "DKK": 7.4756,
-    "GBP": 0.83648,
-    "HUF": 365.7,
-    "PLN": 4.4383,
-    "RON": 5.3497,
-    "SEK": 11.283,
-    "CHF": 0.9293,
-    "ISK": 136.4,
-    "NOK": 10.7,
-    "TRY": 55.0372,
-    "AUD": 1.6548,
-    "BRL": 6.0752,
-    "CAD": 1.5453,
-    "CNY": 7.1757,
-    "HKD": 8.3868,
-    "IDR": 19717.36,
-    "ILS": 3.5508,
-    "INR": 98.813,
-    "KRW": 1439.74,
-    "MXN": 21.3959,
-    "MYR": 4.4807,
-    "NZD": 1.9989,
-    "PHP": 68.66,
-    "SGD": 1.3933,
-    "THB": 36.608,
-    "ZAR": 18.9676,
+    "USD": 1.0707,
+    "JPY": 173.05,
+    "CZK": 24.491,
+    "DKK": 7.4757,
+    "GBP": 0.83743,
+    "HUF": 365.4,
+    "PLN": 4.4253,
+    "RON": 5.3488,
+    "SEK": 11.2465,
+    "CHF": 0.9277,
+    "ISK": 136.3,
+    "NOK": 10.6535,
+    "TRY": 55.0748,
+    "AUD": 1.6517,
+    "BRL": 6.0768,
+    "CAD": 1.5431,
+    "CNY": 7.1782,
+    "HKD": 8.384,
+    "IDR": 19679.73,
+    "ILS": 3.5601,
+    "INR": 98.906,
+    "KRW": 1427.52,
+    "MXN": 21.3899,
+    "MYR": 4.483,
+    "NZD": 1.9953,
+    "PHP": 68.824,
+    "SGD": 1.3934,
+    "THB": 36.586,
+    "ZAR": 18.9817,
     "EUR": 1.0,
-    "VND": 27795.0
+    "VND": 27938.0
   },
   "companies": {
     "india-reliance": {
@@ -67,7 +67,7 @@
           "net_income": 807750000000.0
         }
       ],
-      "checked": "2026-12-18"
+      "checked": "2026-12-21"
     },
     "india-hdfcbank": {
       "currency": "INR",
@@ -101,7 +101,7 @@
           "net_income": 704793400000.0
         }
       ],
-      "checked": "2026-12-18"
+      "checked": "2026-12-21"
     },
     "india-infy": {
       "currency": "USD",
@@ -135,7 +135,7 @@
           "net_income": 3313000000.0
         }
       ],
-      "checked": "2026-12-18"
+      "checked": "2026-12-21"
     },
     "india-tcs": {
       "currency": "INR",
@@ -169,7 +169,7 @@
           "net_income": 492100000000.0
         }
       ],
-      "checked": "2026-12-18"
+      "checked": "2026-12-21"
     },
     "india-hindunilvr": {
       "currency": "INR",
@@ -203,7 +203,7 @@
           "net_income": 150400000000.0
         }
       ],
-      "checked": "2026-12-18"
+      "checked": "2026-12-21"
     },
     "india-bhartiartl": {
       "currency": "INR",
@@ -237,7 +237,7 @@
           "net_income": 266952000000.0
         }
       ],
-      "checked": "2026-12-18"
+      "checked": "2026-12-21"
     },
     "india-drreddy": {
       "currency": "INR",
@@ -271,7 +271,7 @@
           "net_income": 42850000000.0
         }
       ],
-      "checked": "2026-12-18"
+      "checked": "2026-12-21"
     },
     "india-irctc": {
       "currency": "INR",
@@ -305,7 +305,7 @@
           "net_income": 13934547000.0
         }
       ],
-      "checked": "2026-12-18"
+      "checked": "2026-12-21"
     },
     "thailandia-ptt": {
       "currency": "THB",
@@ -339,7 +339,7 @@
           "net_income": 89355520582.0
         }
       ],
-      "checked": "2026-12-18"
+      "checked": "2026-12-21"
     },
     "thailandia-cpall": {
       "currency": "THB",
@@ -373,7 +373,7 @@
           "net_income": 27746000000.0
         }
       ],
-      "checked": "2026-12-18"
+      "checked": "2026-12-21"
     },
     "thailandia-aot": {
       "currency": "THB",
@@ -407,7 +407,7 @@
           "net_income": 18125205627.0
         }
       ],
-      "checked": "2026-12-18"
+      "checked": "2026-12-21"
     },
     "thailandia-advanc": {
       "currency": "THB",
@@ -441,7 +441,7 @@
           "net_income": 47885901716.0
         }
       ],
-      "checked": "2026-12-18"
+      "checked": "2026-12-21"
     },
     "thailandia-bdms": {
       "currency": "THB",
@@ -475,7 +475,7 @@
           "net_income": 15848215386.0
         }
       ],
-      "checked": "2026-12-18"
+      "checked": "2026-12-21"
     },
     "thailandia-kbank": {
       "currency": "THB",
@@ -509,7 +509,7 @@
           "net_income": 49564772000.0
         }
       ],
-      "checked": "2026-12-18"
+      "checked": "2026-12-21"
     },
     "thailandia-delta": {
       "currency": "THB",
@@ -550,7 +550,7 @@
           "net_income": 24814323593.0
         }
       ],
-      "checked": "2026-12-18"
+      "checked": "2026-12-21"
     },
     "thailandia-bh": {
       "currency": "THB",
@@ -584,7 +584,7 @@
           "net_income": 7511763437.0
         }
       ],
-      "checked": "2026-12-18"
+      "checked": "2026-12-21"
     },
     "vietnam-vnm": {
       "currency": "VND",
@@ -618,7 +618,7 @@
           "net_income": 8417384067829.0
         }
       ],
-      "checked": "2026-12-18"
+      "checked": "2026-12-21"
     },
     "vietnam-fpt": {
       "currency": "VND",
@@ -652,7 +652,7 @@
           "net_income": 8865959921832.0
         }
       ],
-      "checked": "2026-12-18"
+      "checked": "2026-12-21"
     },
     "vietnam-vcb": {
       "currency": "VND",
@@ -686,7 +686,7 @@
           "net_income": 32201852000000.0
         }
       ],
-      "checked": "2026-12-18"
+      "checked": "2026-12-21"
     },
     "vietnam-hpg": {
       "currency": "VND",
@@ -720,7 +720,7 @@
           "net_income": 15144110526099.0
         }
       ],
-      "checked": "2026-12-18"
+      "checked": "2026-12-21"
     },
     "vietnam-mwg": {
       "currency": "VND",
@@ -754,7 +754,7 @@
           "net_income": 7033730770169.0
         }
       ],
-      "checked": "2026-12-18"
+      "checked": "2026-12-21"
     },
     "vietnam-msn": {
       "currency": "VND",
@@ -788,7 +788,7 @@
           "net_income": 4108306000000.0
         }
       ],
-      "checked": "2026-12-18"
+      "checked": "2026-12-21"
     },
     "vietnam-vic": {
       "currency": "VND",
@@ -822,7 +822,7 @@
           "net_income": 10685191000000.0
         }
       ],
-      "checked": "2026-12-18"
+      "checked": "2026-12-21"
     },
     "vietnam-pnj": {
       "currency": "VND",
@@ -856,7 +856,7 @@
           "net_income": 2591816462890.0
         }
       ],
-      "checked": "2026-12-18"
+      "checked": "2026-12-21"
     },
     "polonia-pko": {
       "currency": "PLN",
@@ -890,7 +890,7 @@
           "net_income": 10682000000.0
         }
       ],
-      "checked": "2026-12-18"
+      "checked": "2026-12-21"
     },
     "polonia-pkn": {
       "currency": "PLN",
@@ -924,7 +924,7 @@
           "net_income": 2531000000.0
         }
       ],
-      "checked": "2026-12-18"
+      "checked": "2026-12-21"
     },
     "polonia-dnp": {
       "currency": "PLN",
@@ -958,7 +958,7 @@
           "net_income": 1558360000.0
         }
       ],
-      "checked": "2026-12-18"
+      "checked": "2026-12-21"
     },
     "polonia-cdr": {
       "currency": "PLN",
@@ -992,7 +992,7 @@
           "net_income": 594708000.0
         }
       ],
-      "checked": "2026-12-18"
+      "checked": "2026-12-21"
     },
     "polonia-lpp": {
       "currency": "PLN",
@@ -1026,7 +1026,7 @@
           "net_income": 1500000000.0
         }
       ],
-      "checked": "2026-12-18"
+      "checked": "2026-12-21"
     },
     "polonia-ale": {
       "currency": "PLN",
@@ -1060,7 +1060,7 @@
           "net_income": 1517100000.0
         }
       ],
-      "checked": "2026-12-18"
+      "checked": "2026-12-21"
     },
     "polonia-kgh": {
       "currency": "PLN",
@@ -1094,7 +1094,7 @@
           "net_income": 3687000000.0
         }
       ],
-      "checked": "2026-12-18"
+      "checked": "2026-12-21"
     },
     "polonia-txt": {
       "currency": "PLN",
@@ -1128,7 +1128,7 @@
           "net_income": 116608000.0
         }
       ],
-      "checked": "2026-12-18"
+      "checked": "2026-12-21"
     },
     "brasile-petr4": {
       "currency": "USD",
@@ -1162,7 +1162,7 @@
           "net_income": 19634000000.0
         }
       ],
-      "checked": "2026-12-18"
+      "checked": "2026-12-21"
     },
     "brasile-vale3": {
       "currency": "BRL",
@@ -1196,7 +1196,7 @@
           "net_income": 2352000000.0
         }
       ],
-      "checked": "2026-12-18"
+      "checked": "2026-12-21"
     },
     "brasile-itub4": {
       "currency": "BRL",
@@ -1230,7 +1230,7 @@
           "net_income": 44857000000.0
         }
       ],
-      "checked": "2026-12-18"
+      "checked": "2026-12-21"
     },
     "brasile-wege3": {
       "currency": "BRL",
@@ -1264,7 +1264,7 @@
           "net_income": 6376219000.0
         }
       ],
-      "checked": "2026-12-18"
+      "checked": "2026-12-21"
     },
     "brasile-abev3": {
       "currency": "BRL",
@@ -1298,7 +1298,7 @@
           "net_income": 15503400000.0
         }
       ],
-      "checked": "2026-12-18"
+      "checked": "2026-12-21"
     },
     "brasile-embj3": {
       "currency": "USD",
@@ -1332,7 +1332,7 @@
           "net_income": 351900000.0
         }
       ],
-      "checked": "2026-12-18"
+      "checked": "2026-12-21"
     },
     "brasile-rent3": {
       "currency": "BRL",
@@ -1366,7 +1366,7 @@
           "net_income": 1875473000.0
         }
       ],
-      "checked": "2026-12-18"
+      "checked": "2026-12-21"
     },
     "brasile-mglu3": {
       "currency": "BRL",
@@ -1400,7 +1400,7 @@
           "net_income": 204603000.0
         }
       ],
-      "checked": "2026-12-18"
+      "checked": "2026-12-21"
     },
     "india-icicibank": {
       "currency": "INR",
@@ -1434,7 +1434,7 @@
           "net_income": 542077028000.0
         }
       ],
-      "checked": "2026-12-18"
+      "checked": "2026-12-21"
     },
     "india-lt": {
       "currency": "INR",
@@ -1468,7 +1468,7 @@
           "net_income": 160839900000.0
         }
       ],
-      "checked": "2026-12-18"
+      "checked": "2026-12-21"
     },
     "india-sunpharma": {
       "currency": "INR",
@@ -1502,7 +1502,7 @@
           "net_income": 114794200000.0
         }
       ],
-      "checked": "2026-12-18"
+      "checked": "2026-12-21"
     },
     "india-dixon": {
       "currency": "INR",
@@ -1536,7 +1536,7 @@
           "net_income": 14386400000.0
         }
       ],
-      "checked": "2026-12-18"
+      "checked": "2026-12-21"
     },
     "india-pageind": {
       "currency": "INR",
@@ -1570,7 +1570,7 @@
           "net_income": 7638230000.0
         }
       ],
-      "checked": "2026-12-18"
+      "checked": "2026-12-21"
     },
     "india-jublfood": {
       "currency": "INR",
@@ -1604,7 +1604,7 @@
           "net_income": 4284810000.0
         }
       ],
-      "checked": "2026-12-18"
+      "checked": "2026-12-21"
     },
     "india-lalpathlab": {
       "currency": "INR",
@@ -1638,7 +1638,7 @@
           "net_income": 5047790000.0
         }
       ],
-      "checked": "2026-12-18"
+      "checked": "2026-12-21"
     },
     "india-kpittech": {
       "currency": "INR",
@@ -1672,7 +1672,7 @@
           "net_income": 6373390000.0
         }
       ],
-      "checked": "2026-12-18"
+      "checked": "2026-12-21"
     },
     "india-affle": {
       "currency": "INR",
@@ -1706,7 +1706,7 @@
           "net_income": 4548510000.0
         }
       ],
-      "checked": "2026-12-18"
+      "checked": "2026-12-21"
     },
     "india-cdsl": {
       "currency": "INR",
@@ -1740,7 +1740,7 @@
           "net_income": 4561318000.0
         }
       ],
-      "checked": "2026-12-18"
+      "checked": "2026-12-21"
     },
     "india-kaynes": {
       "currency": "INR",
@@ -1774,7 +1774,7 @@
           "net_income": 3638900000.0
         }
       ],
-      "checked": "2026-12-18"
+      "checked": "2026-12-21"
     },
     "india-relaxo": {
       "currency": "INR",
@@ -1808,7 +1808,7 @@
           "net_income": 1792700000.0
         }
       ],
-      "checked": "2026-12-18"
+      "checked": "2026-12-21"
     },
     "thailandia-gulf": {
       "currency": "THB",
@@ -1842,7 +1842,7 @@
           "net_income": 18170334000.0
         }
       ],
-      "checked": "2026-12-18"
+      "checked": "2026-12-21"
     },
     "thailandia-scb": {
       "currency": "THB",
@@ -1876,7 +1876,7 @@
           "net_income": 47487980000.0
         }
       ],
-      "checked": "2026-12-18"
+      "checked": "2026-12-21"
     },
     "thailandia-scc": {
       "currency": "THB",
@@ -1910,7 +1910,7 @@
           "net_income": 14075020000.0
         }
       ],
-      "checked": "2026-12-18"
+      "checked": "2026-12-21"
     },
     "thailandia-mint": {
       "currency": "THB",
@@ -1944,7 +1944,7 @@
           "net_income": 7304000000.0
         }
       ],
-      "checked": "2026-12-18"
+      "checked": "2026-12-21"
     },
     "thailandia-hmpro": {
       "currency": "THB",
@@ -1978,7 +1978,7 @@
           "net_income": 6011390871.0
         }
       ],
-      "checked": "2026-12-18"
+      "checked": "2026-12-21"
     },
     "thailandia-tu": {
       "currency": "THB",
@@ -2012,7 +2012,7 @@
           "net_income": 4609416000.0
         }
       ],
-      "checked": "2026-12-18"
+      "checked": "2026-12-21"
     },
     "thailandia-bch": {
       "currency": "THB",
@@ -2046,7 +2046,7 @@
           "net_income": 1316360014.0
         }
       ],
-      "checked": "2026-12-18"
+      "checked": "2026-12-21"
     },
     "thailandia-com7": {
       "currency": "THB",
@@ -2080,7 +2080,7 @@
           "net_income": 4063531000.0
         }
       ],
-      "checked": "2026-12-18"
+      "checked": "2026-12-21"
     },
     "thailandia-hana": {
       "currency": "THB",
@@ -2114,7 +2114,7 @@
           "net_income": 670398931.0
         }
       ],
-      "checked": "2026-12-18"
+      "checked": "2026-12-21"
     },
     "thailandia-cbg": {
       "currency": "THB",
@@ -2148,7 +2148,7 @@
           "net_income": 2319564016.0
         }
       ],
-      "checked": "2026-12-18"
+      "checked": "2026-12-21"
     },
     "thailandia-mtc": {
       "currency": "THB",
@@ -2182,7 +2182,7 @@
           "net_income": 6723275308.0
         }
       ],
-      "checked": "2026-12-18"
+      "checked": "2026-12-21"
     },
     "thailandia-bem": {
       "currency": "THB",
@@ -2216,7 +2216,7 @@
           "net_income": 3780809937.0
         }
       ],
-      "checked": "2026-12-18"
+      "checked": "2026-12-21"
     },
     "vietnam-bid": {
       "currency": "VND",
@@ -2250,7 +2250,7 @@
           "net_income": 26457802000000.0
         }
       ],
-      "checked": "2026-12-18"
+      "checked": "2026-12-21"
     },
     "vietnam-tcb": {
       "currency": "VND",
@@ -2284,7 +2284,7 @@
           "net_income": 25254851000000.0
         }
       ],
-      "checked": "2026-12-18"
+      "checked": "2026-12-21"
     },
     "vietnam-vhm": {
       "currency": "VND",
@@ -2318,7 +2318,7 @@
           "net_income": 41895255000000.0
         }
       ],
-      "checked": "2026-12-18"
+      "checked": "2026-12-21"
     },
     "vietnam-vjc": {
       "currency": "VND",
@@ -2352,7 +2352,7 @@
           "net_income": 2122533969007.0
         }
       ],
-      "checked": "2026-12-18"
+      "checked": "2026-12-21"
     },
     "vietnam-sab": {
       "currency": "VND",
@@ -2386,7 +2386,7 @@
           "net_income": 4423539822535.0
         }
       ],
-      "checked": "2026-12-18"
+      "checked": "2026-12-21"
     },
     "vietnam-gmd": {
       "currency": "VND",
@@ -2420,7 +2420,7 @@
           "net_income": 1615179439272.0
         }
       ],
-      "checked": "2026-12-18"
+      "checked": "2026-12-21"
     },
     "vietnam-ree": {
       "currency": "VND",
@@ -2454,7 +2454,7 @@
           "net_income": 2529125816261.0
         }
       ],
-      "checked": "2026-12-18"
+      "checked": "2026-12-21"
     },
     "vietnam-vhc": {
       "currency": "VND",
@@ -2488,7 +2488,7 @@
           "net_income": 1418266289706.0
         }
       ],
-      "checked": "2026-12-18"
+      "checked": "2026-12-21"
     },
     "vietnam-frt": {
       "currency": "VND",
@@ -2522,7 +2522,7 @@
           "net_income": 792420646891.0
         }
       ],
-      "checked": "2026-12-18"
+      "checked": "2026-12-21"
     },
     "vietnam-dgw": {
       "currency": "VND",
@@ -2556,7 +2556,7 @@
           "net_income": 547331236542.0
         }
       ],
-      "checked": "2026-12-18"
+      "checked": "2026-12-21"
     },
     "vietnam-imp": {
       "currency": "VND",
@@ -2590,7 +2590,7 @@
           "net_income": 304389283536.0
         }
       ],
-      "checked": "2026-12-18"
+      "checked": "2026-12-21"
     },
     "vietnam-nlg": {
       "currency": "VND",
@@ -2624,7 +2624,7 @@
           "net_income": 661303041282.0
         }
       ],
-      "checked": "2026-12-18"
+      "checked": "2026-12-21"
     },
     "polonia-pzu": {
       "currency": "PLN",
@@ -2658,7 +2658,7 @@
           "net_income": 6699000000.0
         }
       ],
-      "checked": "2026-12-18"
+      "checked": "2026-12-21"
     },
     "polonia-peo": {
       "currency": "PLN",
@@ -2692,7 +2692,7 @@
           "net_income": 7015000000.0
         }
       ],
-      "checked": "2026-12-18"
+      "checked": "2026-12-21"
     },
     "polonia-ebp": {
       "currency": "PLN",
@@ -2726,7 +2726,7 @@
           "net_income": 6478814000.0
         }
       ],
-      "checked": "2026-12-18"
+      "checked": "2026-12-21"
     },
     "polonia-bft": {
       "currency": "PLN",
@@ -2760,7 +2760,7 @@
           "net_income": 570850000.0
         }
       ],
-      "checked": "2026-12-18"
+      "checked": "2026-12-21"
     },
     "polonia-bdx": {
       "currency": "PLN",
@@ -2794,7 +2794,7 @@
           "net_income": 748014000.0
         }
       ],
-      "checked": "2026-12-18"
+      "checked": "2026-12-21"
     },
     "polonia-acp": {
       "currency": "PLN",
@@ -2828,7 +2828,7 @@
           "net_income": 1138700000.0
         }
       ],
-      "checked": "2026-12-18"
+      "checked": "2026-12-21"
     },
     "polonia-kru": {
       "currency": "PLN",
@@ -2862,7 +2862,7 @@
           "net_income": 1085008000.0
         }
       ],
-      "checked": "2026-12-18"
+      "checked": "2026-12-21"
     },
     "polonia-xtb": {
       "currency": "PLN",
@@ -2896,7 +2896,7 @@
           "net_income": 644194000.0
         }
       ],
-      "checked": "2026-12-18"
+      "checked": "2026-12-21"
     },
     "polonia-car": {
       "currency": "PLN",
@@ -2930,7 +2930,7 @@
           "net_income": 806420000.0
         }
       ],
-      "checked": "2026-12-18"
+      "checked": "2026-12-21"
     },
     "polonia-apr": {
       "currency": "PLN",
@@ -2964,7 +2964,7 @@
           "net_income": 198932000.0
         }
       ],
-      "checked": "2026-12-18"
+      "checked": "2026-12-21"
     },
     "polonia-11b": {
       "currency": "PLN",
@@ -2998,7 +2998,7 @@
           "net_income": 6942666.0
         }
       ],
-      "checked": "2026-12-18"
+      "checked": "2026-12-21"
     },
     "polonia-gpp": {
       "currency": "PLN",
@@ -3032,7 +3032,7 @@
           "net_income": 238654000.0
         }
       ],
-      "checked": "2026-12-18"
+      "checked": "2026-12-21"
     },
     "brasile-bbas3": {
       "currency": "BRL",
@@ -3066,7 +3066,7 @@
           "net_income": 13698124000.0
         }
       ],
-      "checked": "2026-12-18"
+      "checked": "2026-12-21"
     },
     "brasile-bpac11": {
       "currency": "BRL",
@@ -3100,7 +3100,7 @@
           "net_income": 15947050000.0
         }
       ],
-      "checked": "2026-12-18"
+      "checked": "2026-12-21"
     },
     "brasile-b3sa3": {
       "currency": "BRL",
@@ -3134,7 +3134,7 @@
           "net_income": 4585619000.0
         }
       ],
-      "checked": "2026-12-18"
+      "checked": "2026-12-21"
     },
     "brasile-suzb3": {
       "currency": "BRL",
@@ -3168,7 +3168,7 @@
           "net_income": 13408189000.0
         }
       ],
-      "checked": "2026-12-18"
+      "checked": "2026-12-21"
     },
     "brasile-tots3": {
       "currency": "BRL",
@@ -3202,7 +3202,7 @@
           "net_income": 891741000.0
         }
       ],
-      "checked": "2026-12-18"
+      "checked": "2026-12-21"
     },
     "brasile-radl3": {
       "currency": "BRL",
@@ -3236,7 +3236,7 @@
           "net_income": 1296861000.0
         }
       ],
-      "checked": "2026-12-18"
+      "checked": "2026-12-21"
     },
     "brasile-lren3": {
       "currency": "BRL",
@@ -3270,7 +3270,7 @@
           "net_income": 1457566000.0
         }
       ],
-      "checked": "2026-12-18"
+      "checked": "2026-12-21"
     },
     "brasile-viva3": {
       "currency": "BRL",
@@ -3304,7 +3304,7 @@
           "net_income": 619502000.0
         }
       ],
-      "checked": "2026-12-18"
+      "checked": "2026-12-21"
     },
     "brasile-slce3": {
       "currency": "BRL",
@@ -3338,7 +3338,7 @@
           "net_income": 555573000.0
         }
       ],
-      "checked": "2026-12-18"
+      "checked": "2026-12-21"
     },
     "brasile-flry3": {
       "currency": "BRL",
@@ -3372,7 +3372,7 @@
           "net_income": 612831000.0
         }
       ],
-      "checked": "2026-12-18"
+      "checked": "2026-12-21"
     },
     "brasile-intb3": {
       "currency": "BRL",
@@ -3406,7 +3406,7 @@
           "net_income": 482772000.0
         }
       ],
-      "checked": "2026-12-18"
+      "checked": "2026-12-21"
     },
     "brasile-grnd3": {
       "currency": "BRL",
@@ -3440,7 +3440,7 @@
           "net_income": 644808000.0
         }
       ],
-      "checked": "2026-12-18"
+      "checked": "2026-12-21"
     },
     "singapore-d05": {
       "currency": "SGD",
@@ -3474,7 +3474,7 @@
           "net_income": 10898000000.0
         }
       ],
-      "checked": "2026-12-18"
+      "checked": "2026-12-21"
     },
     "singapore-o39": {
       "currency": "SGD",
@@ -3508,7 +3508,7 @@
           "net_income": 7337000000.0
         }
       ],
-      "checked": "2026-12-18"
+      "checked": "2026-12-21"
     },
     "singapore-u11": {
       "currency": "SGD",
@@ -3542,7 +3542,7 @@
           "net_income": 4589000000.0
         }
       ],
-      "checked": "2026-12-18"
+      "checked": "2026-12-21"
     },
     "singapore-z74": {
       "currency": "SGD",
@@ -3576,7 +3576,7 @@
           "net_income": 5606100000.0
         }
       ],
-      "checked": "2026-12-18"
+      "checked": "2026-12-21"
     },
     "singapore-s63": {
       "currency": "SGD",
@@ -3610,7 +3610,7 @@
           "net_income": 462770000.0
         }
       ],
-      "checked": "2026-12-18"
+      "checked": "2026-12-21"
     },
     "singapore-s68": {
       "currency": "SGD",
@@ -3644,7 +3644,7 @@
           "net_income": 698411000.0
         }
       ],
-      "checked": "2026-12-18"
+      "checked": "2026-12-21"
     },
     "singapore-c6l": {
       "currency": "SGD",
@@ -3678,7 +3678,7 @@
           "net_income": 1184000000.0
         }
       ],
-      "checked": "2026-12-18"
+      "checked": "2026-12-21"
     },
     "singapore-bn4": {
       "currency": "SGD",
@@ -3712,7 +3712,7 @@
           "net_income": 788508000.0
         }
       ],
-      "checked": "2026-12-18"
+      "checked": "2026-12-21"
     },
     "singapore-f34": {
       "currency": "USD",
@@ -3746,7 +3746,7 @@
           "net_income": 1410872000.0
         }
       ],
-      "checked": "2026-12-18"
+      "checked": "2026-12-21"
     },
     "singapore-c38u": {
       "currency": "SGD",
@@ -3780,7 +3780,7 @@
           "net_income": 937287000.0
         }
       ],
-      "checked": "2026-12-18"
+      "checked": "2026-12-21"
     },
     "singapore-u96": {
       "currency": "SGD",
@@ -3814,7 +3814,7 @@
           "net_income": 984000000.0
         }
       ],
-      "checked": "2026-12-18"
+      "checked": "2026-12-21"
     },
     "singapore-g13": {
       "currency": "SGD",
@@ -3848,7 +3848,7 @@
           "net_income": 390346000.0
         }
       ],
-      "checked": "2026-12-18"
+      "checked": "2026-12-21"
     },
     "singapore-v03": {
       "currency": "SGD",
@@ -3882,7 +3882,7 @@
           "net_income": 226958000.0
         }
       ],
-      "checked": "2026-12-18"
+      "checked": "2026-12-21"
     },
     "singapore-c52": {
       "currency": "SGD",
@@ -3916,7 +3916,7 @@
           "net_income": 230300000.0
         }
       ],
-      "checked": "2026-12-18"
+      "checked": "2026-12-21"
     },
     "singapore-s58": {
       "currency": "SGD",
@@ -3950,7 +3950,7 @@
           "net_income": 285200000.0
         }
       ],
-      "checked": "2026-12-18"
+      "checked": "2026-12-21"
     },
     "singapore-c09": {
       "currency": "SGD",
@@ -3984,7 +3984,7 @@
           "net_income": 620276000.0
         }
       ],
-      "checked": "2026-12-18"
+      "checked": "2026-12-21"
     },
     "singapore-bs6": {
       "currency": "CNY",
@@ -4018,7 +4018,7 @@
           "net_income": 8637076000.0
         }
       ],
-      "checked": "2026-12-18"
+      "checked": "2026-12-21"
     },
     "singapore-ov8": {
       "currency": "SGD",
@@ -4052,7 +4052,7 @@
           "net_income": 149455000.0
         }
       ],
-      "checked": "2026-12-18"
+      "checked": "2026-12-21"
     },
     "singapore-aiy": {
       "currency": "SGD",
@@ -4086,7 +4086,7 @@
           "net_income": 100012571.0
         }
       ],
-      "checked": "2026-12-18"
+      "checked": "2026-12-21"
     },
     "singapore-bsl": {
       "currency": "SGD",
@@ -4120,7 +4120,7 @@
           "net_income": 70570000.0
         }
       ],
-      "checked": "2026-12-18"
+      "checked": "2026-12-21"
     },
     "sudafrica-npn": {
       "currency": "USD",
@@ -4154,7 +4154,7 @@
           "net_income": 4972000000.0
         }
       ],
-      "checked": "2026-12-18"
+      "checked": "2026-12-21"
     },
     "sudafrica-fsr": {
       "currency": "ZAR",
@@ -4188,7 +4188,7 @@
           "net_income": 35749000000.0
         }
       ],
-      "checked": "2026-12-18"
+      "checked": "2026-12-21"
     },
     "sudafrica-sbk": {
       "currency": "ZAR",
@@ -4222,7 +4222,7 @@
           "net_income": 49100000000.0
         }
       ],
-      "checked": "2026-12-18"
+      "checked": "2026-12-21"
     },
     "sudafrica-cpi": {
       "currency": "ZAR",
@@ -4256,7 +4256,7 @@
           "net_income": 16829275000.0
         }
       ],
-      "checked": "2026-12-18"
+      "checked": "2026-12-21"
     },
     "sudafrica-gfi": {
       "currency": "USD",
@@ -4290,7 +4290,7 @@
           "net_income": 3567400000.0
         }
       ],
-      "checked": "2026-12-18"
+      "checked": "2026-12-21"
     },
     "sudafrica-mtn": {
       "currency": "ZAR",
@@ -4324,7 +4324,7 @@
           "net_income": 20262000000.0
         }
       ],
-      "checked": "2026-12-18"
+      "checked": "2026-12-21"
     },
     "sudafrica-shp": {
       "currency": "ZAR",
@@ -4358,7 +4358,7 @@
           "net_income": 7945000000.0
         }
       ],
-      "checked": "2026-12-18"
+      "checked": "2026-12-21"
     },
     "sudafrica-slm": {
       "currency": "ZAR",
@@ -4392,7 +4392,7 @@
           "net_income": 15941000000.0
         }
       ],
-      "checked": "2026-12-18"
+      "checked": "2026-12-21"
     },
     "sudafrica-val": {
       "currency": "ZAR",
@@ -4426,7 +4426,7 @@
           "net_income": 15420000000.0
         }
       ],
-      "checked": "2026-12-18"
+      "checked": "2026-12-21"
     },
     "sudafrica-bid": {
       "currency": "ZAR",
@@ -4460,7 +4460,7 @@
           "net_income": 8948608000.0
         }
       ],
-      "checked": "2026-12-18"
+      "checked": "2026-12-21"
     },
     "sudafrica-cls": {
       "currency": "ZAR",
@@ -4501,7 +4501,7 @@
           "net_income": 3318643000.0
         }
       ],
-      "checked": "2026-12-18"
+      "checked": "2026-12-21"
     },
     "sudafrica-mrp": {
       "currency": "ZAR",
@@ -4535,10 +4535,10 @@
           "net_income": 3732000000.0
         }
       ],
-      "checked": "2026-12-18"
+      "checked": "2026-12-21"
     },
     "sudafrica-dsy": {
-      "currency": null,
+      "currency": "ZAR",
       "years": [
         {
           "year": 2023,
@@ -4569,10 +4569,10 @@
           "net_income": 13132000000.0
         }
       ],
-      "checked": "2026-12-18"
+      "checked": "2026-12-21"
     },
     "sudafrica-sol": {
-      "currency": null,
+      "currency": "ZAR",
       "years": [
         {
           "year": 2023,
@@ -4603,10 +4603,10 @@
           "net_income": 12149000000.0
         }
       ],
-      "checked": "2026-12-18"
+      "checked": "2026-12-21"
     },
     "sudafrica-bvt": {
-      "currency": null,
+      "currency": "ZAR",
       "years": [
         {
           "year": 2023,
@@ -4637,10 +4637,10 @@
           "net_income": 6145829000.0
         }
       ],
-      "checked": "2026-12-18"
+      "checked": "2026-12-21"
     },
     "sudafrica-apn": {
-      "currency": null,
+      "currency": "ZAR",
       "years": [
         {
           "year": 2023,
@@ -4671,10 +4671,10 @@
           "net_income": 2647000000.0
         }
       ],
-      "checked": "2026-12-18"
+      "checked": "2026-12-21"
     },
     "sudafrica-tbs": {
-      "currency": null,
+      "currency": "ZAR",
       "years": [
         {
           "year": 2022,
@@ -4712,10 +4712,10 @@
           "net_income": null
         }
       ],
-      "checked": "2026-12-18"
+      "checked": "2026-12-21"
     },
     "sudafrica-pik": {
-      "currency": null,
+      "currency": "ZAR",
       "years": [
         {
           "year": 2023,
@@ -4746,10 +4746,10 @@
           "net_income": -728000000.0
         }
       ],
-      "checked": "2026-12-18"
+      "checked": "2026-12-21"
     },
     "sudafrica-whl": {
-      "currency": null,
+      "currency": "ZAR",
       "years": [
         {
           "year": 2023,
@@ -4780,10 +4780,10 @@
           "net_income": 2319000000.0
         }
       ],
-      "checked": "2026-12-18"
+      "checked": "2026-12-21"
     },
     "sudafrica-pph": {
-      "currency": null,
+      "currency": "ZAR",
       "years": [
         {
           "year": 2022,
@@ -4821,10 +4821,10 @@
           "net_income": null
         }
       ],
-      "checked": "2026-12-18"
+      "checked": "2026-12-21"
     },
     "australia-bhp": {
-      "currency": null,
+      "currency": "USD",
       "years": [
         {
           "year": 2023,
@@ -4855,10 +4855,10 @@
           "net_income": 9833000000.0
         }
       ],
-      "checked": "2026-12-18"
+      "checked": "2026-12-21"
     },
     "australia-cba": {
-      "currency": null,
+      "currency": "AUD",
       "years": [
         {
           "year": 2023,
@@ -4889,10 +4889,10 @@
           "net_income": 10866000000.0
         }
       ],
-      "checked": "2026-12-18"
+      "checked": "2026-12-21"
     },
     "australia-csl": {
-      "currency": null,
+      "currency": "USD",
       "years": [
         {
           "year": 2023,
@@ -4923,10 +4923,10 @@
           "net_income": -2579000000.0
         }
       ],
-      "checked": "2026-12-18"
+      "checked": "2026-12-21"
     },
     "australia-wbc": {
-      "currency": null,
+      "currency": "AUD",
       "years": [
         {
           "year": 2022,
@@ -4957,10 +4957,10 @@
           "net_income": 6806000000.0
         }
       ],
-      "checked": "2026-12-18"
+      "checked": "2026-12-21"
     },
     "australia-nab": {
-      "currency": null,
+      "currency": "AUD",
       "years": [
         {
           "year": 2022,
@@ -4991,10 +4991,10 @@
           "net_income": 6143000000.0
         }
       ],
-      "checked": "2026-12-18"
+      "checked": "2026-12-21"
     },
     "australia-anz": {
-      "currency": null,
+      "currency": "AUD",
       "years": [
         {
           "year": 2023,
@@ -5025,10 +5025,10 @@
           "net_income": 7270000000.0
         }
       ],
-      "checked": "2026-12-18"
+      "checked": "2026-12-21"
     },
     "australia-wes": {
-      "currency": null,
+      "currency": "AUD",
       "years": [
         {
           "year": 2023,
@@ -5059,10 +5059,10 @@
           "net_income": 2874000000.0
         }
       ],
-      "checked": "2026-12-18"
+      "checked": "2026-12-21"
     },
     "australia-mqg": {
-      "currency": null,
+      "currency": "AUD",
       "years": [
         {
           "year": 2023,
@@ -5093,10 +5093,10 @@
           "net_income": 4847000000.0
         }
       ],
-      "checked": "2026-12-18"
+      "checked": "2026-12-21"
     },
     "australia-wow": {
-      "currency": null,
+      "currency": "AUD",
       "years": [
         {
           "year": 2023,
@@ -5127,10 +5127,10 @@
           "net_income": 1138000000.0
         }
       ],
-      "checked": "2026-12-18"
+      "checked": "2026-12-21"
     },
     "australia-fmg": {
-      "currency": null,
+      "currency": "USD",
       "years": [
         {
           "year": 2023,
@@ -5161,10 +5161,10 @@
           "net_income": 2870000000.0
         }
       ],
-      "checked": "2026-12-18"
+      "checked": "2026-12-21"
     },
     "australia-jbh": {
-      "currency": null,
+      "currency": "AUD",
       "years": [
         {
           "year": 2023,
@@ -5195,10 +5195,10 @@
           "net_income": 489900000.0
         }
       ],
-      "checked": "2026-12-18"
+      "checked": "2026-12-21"
     },
     "australia-brg": {
-      "currency": null,
+      "currency": "AUD",
       "years": [
         {
           "year": 2023,
@@ -5229,10 +5229,10 @@
           "net_income": 138127000.0
         }
       ],
-      "checked": "2026-12-18"
+      "checked": "2026-12-21"
     },
     "australia-lyc": {
-      "currency": null,
+      "currency": "AUD",
       "years": [
         {
           "year": 2023,
@@ -5263,10 +5263,10 @@
           "net_income": 222352000.0
         }
       ],
-      "checked": "2026-12-18"
+      "checked": "2026-12-21"
     },
     "australia-qan": {
-      "currency": null,
+      "currency": "AUD",
       "years": [
         {
           "year": 2023,
@@ -5297,10 +5297,10 @@
           "net_income": 1289000000.0
         }
       ],
-      "checked": "2026-12-18"
+      "checked": "2026-12-21"
     },
     "australia-twe": {
-      "currency": null,
+      "currency": "AUD",
       "years": [
         {
           "year": 2023,
@@ -5331,10 +5331,10 @@
           "net_income": -1077800000.0
         }
       ],
-      "checked": "2026-12-18"
+      "checked": "2026-12-21"
     },
     "australia-dmp": {
-      "currency": null,
+      "currency": "AUD",
       "years": [
         {
           "year": 2023,
@@ -5365,10 +5365,10 @@
           "net_income": -134159000.0
         }
       ],
-      "checked": "2026-12-18"
+      "checked": "2026-12-21"
     },
     "australia-sek": {
-      "currency": null,
+      "currency": "AUD",
       "years": [
         {
           "year": 2023,
@@ -5399,10 +5399,10 @@
           "net_income": -371300000.0
         }
       ],
-      "checked": "2026-12-18"
+      "checked": "2026-12-21"
     },
     "australia-rhc": {
-      "currency": null,
+      "currency": "AUD",
       "years": [
         {
           "year": 2023,
@@ -5433,10 +5433,10 @@
           "net_income": 329200000.0
         }
       ],
-      "checked": "2026-12-18"
+      "checked": "2026-12-21"
     },
     "australia-pls": {
-      "currency": null,
+      "currency": "AUD",
       "years": [
         {
           "year": 2023,
@@ -5467,10 +5467,10 @@
           "net_income": 525761000.0
         }
       ],
-      "checked": "2026-12-18"
+      "checked": "2026-12-21"
     },
     "australia-flt": {
-      "currency": null,
+      "currency": "AUD",
       "years": [
         {
           "year": 2023,
@@ -5501,7 +5501,7 @@
           "net_income": 149174000.0
         }
       ],
-      "checked": "2026-12-18"
+      "checked": "2026-12-21"
     }
   }
 }
