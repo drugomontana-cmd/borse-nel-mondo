@@ -1,15 +1,15 @@
 {
-  "updated_at": "2026-12-22T22:26:00Z",
+  "updated_at": "2026-12-23T22:11:51Z",
   "source": "Yahoo Finance (dividendi pagati, payout ratio, ISIN)",
   "fx_year_ago_per_eur": {
-    "AUD": 1.770900011062622,
-    "BRL": 6.442999839782715,
-    "INR": 103.93499755859375,
-    "PLN": 4.203169822692871,
-    "SGD": 1.5134999752044678,
-    "THB": 36.04499816894531,
-    "VND": 30586.0,
-    "ZAR": 19.615140914916992
+    "AUD": 1.7666000127792358,
+    "BRL": 6.5703020095825195,
+    "INR": 105.33000183105469,
+    "PLN": 4.21435022354126,
+    "SGD": 1.5151699781417847,
+    "THB": 36.59000015258789,
+    "VND": 30676.0,
+    "ZAR": 19.64525032043457
   },
   "companies": {
     "india-reliance": {
@@ -45,7 +45,7 @@
         ]
       ],
       "isin": "INE002A01018",
-      "checked": "2026-12-22"
+      "checked": "2026-12-23"
     },
     "india-hdfcbank": {
       "payout_ratio": 0.24040002,
@@ -80,7 +80,7 @@
         ]
       ],
       "isin": "INE040A01034",
-      "checked": "2026-12-22"
+      "checked": "2026-12-23"
     },
     "india-infy": {
       "payout_ratio": 0.6778,
@@ -135,7 +135,7 @@
         ]
       ],
       "isin": null,
-      "checked": "2026-12-22"
+      "checked": "2026-12-23"
     },
     "india-tcs": {
       "payout_ratio": 0.4557,
@@ -242,7 +242,7 @@
         ]
       ],
       "isin": null,
-      "checked": "2026-12-22"
+      "checked": "2026-12-23"
     },
     "india-hindunilvr": {
       "payout_ratio": 0.9103,
@@ -297,7 +297,7 @@
         ]
       ],
       "isin": "INE030A01027",
-      "checked": "2026-12-22"
+      "checked": "2026-12-23"
     },
     "india-bhartiartl": {
       "payout_ratio": 0.4725,
@@ -328,7 +328,7 @@
         ]
       ],
       "isin": null,
-      "checked": "2026-12-22"
+      "checked": "2026-12-23"
     },
     "india-drreddy": {
       "payout_ratio": 0.2382,
@@ -363,7 +363,7 @@
         ]
       ],
       "isin": null,
-      "checked": "2026-12-22"
+      "checked": "2026-12-23"
     },
     "india-irctc": {
       "payout_ratio": 0.5478,
@@ -426,7 +426,7 @@
         ]
       ],
       "isin": null,
-      "checked": "2026-12-22"
+      "checked": "2026-12-23"
     },
     "thailandia-ptt": {
       "payout_ratio": 0.5129,
@@ -481,7 +481,7 @@
         ]
       ],
       "isin": null,
-      "checked": "2026-12-22"
+      "checked": "2026-12-23"
     },
     "thailandia-cpall": {
       "payout_ratio": 0.4979,
@@ -512,7 +512,7 @@
         ]
       ],
       "isin": null,
-      "checked": "2026-12-22"
+      "checked": "2026-12-23"
     },
     "thailandia-aot": {
       "payout_ratio": 0.6,
@@ -539,7 +539,7 @@
         ]
       ],
       "isin": null,
-      "checked": "2026-12-22"
+      "checked": "2026-12-23"
     },
     "thailandia-advanc": {
       "payout_ratio": 0.92480004,
@@ -598,7 +598,7 @@
         ]
       ],
       "isin": null,
-      "checked": "2026-12-22"
+      "checked": "2026-12-23"
     },
     "thailandia-bdms": {
       "payout_ratio": 0.76339996,
@@ -653,7 +653,7 @@
         ]
       ],
       "isin": null,
-      "checked": "2026-12-22"
+      "checked": "2026-12-23"
     },
     "thailandia-kbank": {
       "payout_ratio": 0.5552,
@@ -712,7 +712,7 @@
         ]
       ],
       "isin": null,
-      "checked": "2026-12-22"
+      "checked": "2026-12-23"
     },
     "thailandia-delta": {
       "payout_ratio": 0.24790001,
@@ -747,7 +747,7 @@
         ]
       ],
       "isin": null,
-      "checked": "2026-12-22"
+      "checked": "2026-12-23"
     },
     "thailandia-bh": {
       "payout_ratio": 0.7964,
@@ -802,7 +802,7 @@
         ]
       ],
       "isin": null,
-      "checked": "2026-12-22"
+      "checked": "2026-12-23"
     },
     "vietnam-vnm": {
       "payout_ratio": 0.9575,
@@ -873,7 +873,7 @@
         ]
       ],
       "isin": null,
-      "checked": "2026-12-22"
+      "checked": "2026-12-23"
     },
     "vietnam-fpt": {
       "payout_ratio": 0.3489,
@@ -928,7 +928,7 @@
         ]
       ],
       "isin": "AU000000FZR3",
-      "checked": "2026-12-22"
+      "checked": "2026-12-23"
     },
     "vietnam-vcb": {
       "payout_ratio": 0.097200006,
@@ -951,7 +951,7 @@
         ]
       ],
       "isin": null,
-      "checked": "2026-12-22"
+      "checked": "2026-12-23"
     },
     "vietnam-hpg": {
       "payout_ratio": 0.14140001,
@@ -974,7 +974,7 @@
         ]
       ],
       "isin": null,
-      "checked": "2026-12-22"
+      "checked": "2026-12-23"
     },
     "vietnam-mwg": {
       "payout_ratio": 0.13159999,
@@ -1013,7 +1013,7 @@
         ]
       ],
       "isin": null,
-      "checked": "2026-12-22"
+      "checked": "2026-12-23"
     },
     "vietnam-msn": {
       "payout_ratio": 0.0,
@@ -1040,7 +1040,7 @@
         ]
       ],
       "isin": null,
-      "checked": "2026-12-22"
+      "checked": "2026-12-23"
     },
     "vietnam-vic": {
       "payout_ratio": 0.0,
@@ -1051,7 +1051,7 @@
         ]
       ],
       "isin": null,
-      "checked": "2026-12-22"
+      "checked": "2026-12-23"
     },
     "vietnam-pnj": {
       "payout_ratio": 0.4013,
@@ -1118,7 +1118,7 @@
         ]
       ],
       "isin": null,
-      "checked": "2026-12-22"
+      "checked": "2026-12-23"
     },
     "polonia-pko": {
       "payout_ratio": 0.70089996,
@@ -1145,7 +1145,7 @@
         ]
       ],
       "isin": null,
-      "checked": "2026-12-22"
+      "checked": "2026-12-23"
     },
     "polonia-pkn": {
       "payout_ratio": 0.5751,
@@ -1180,13 +1180,13 @@
         ]
       ],
       "isin": null,
-      "checked": "2026-12-22"
+      "checked": "2026-12-23"
     },
     "polonia-dnp": {
       "payout_ratio": 0.0,
       "dividends": [],
       "isin": null,
-      "checked": "2026-12-22"
+      "checked": "2026-12-23"
     },
     "polonia-cdr": {
       "payout_ratio": 0.0,
@@ -1217,7 +1217,7 @@
         ]
       ],
       "isin": null,
-      "checked": "2026-12-22"
+      "checked": "2026-12-23"
     },
     "polonia-lpp": {
       "payout_ratio": 0.52900004,
@@ -1260,13 +1260,13 @@
         ]
       ],
       "isin": null,
-      "checked": "2026-12-22"
+      "checked": "2026-12-23"
     },
     "polonia-ale": {
       "payout_ratio": 0.0,
       "dividends": [],
       "isin": null,
-      "checked": "2026-12-22"
+      "checked": "2026-12-23"
     },
     "polonia-kgh": {
       "payout_ratio": 0.0294,
@@ -1293,7 +1293,7 @@
         ]
       ],
       "isin": null,
-      "checked": "2026-12-22"
+      "checked": "2026-12-23"
     },
     "polonia-txt": {
       "payout_ratio": 1.5333999,
@@ -1369,10 +1369,14 @@
         [
           "2026-10-07",
           2.13
+        ],
+        [
+          "2026-12-23",
+          1.21
         ]
       ],
       "isin": null,
-      "checked": "2026-12-22"
+      "checked": "2026-12-23"
     },
     "brasile-petr4": {
       "payout_ratio": 0.3339,
@@ -1483,7 +1487,7 @@
         ]
       ],
       "isin": null,
-      "checked": "2026-12-22"
+      "checked": "2026-12-23"
     },
     "brasile-vale3": {
       "payout_ratio": 5.0819,
@@ -1558,7 +1562,7 @@
         ]
       ],
       "isin": null,
-      "checked": "2026-12-22"
+      "checked": "2026-12-23"
     },
     "brasile-itub4": {
       "payout_ratio": 0.7225,
@@ -1961,7 +1965,7 @@
         ]
       ],
       "isin": null,
-      "checked": "2026-12-22"
+      "checked": "2026-12-23"
     },
     "brasile-wege3": {
       "payout_ratio": 1.1123,
@@ -2112,7 +2116,7 @@
         ]
       ],
       "isin": null,
-      "checked": "2026-12-22"
+      "checked": "2026-12-23"
     },
     "brasile-abev3": {
       "payout_ratio": 0.72410005,
@@ -2167,7 +2171,7 @@
         ]
       ],
       "isin": null,
-      "checked": "2026-12-22"
+      "checked": "2026-12-23"
     },
     "brasile-embj3": {
       "payout_ratio": 0.4105,
@@ -2202,7 +2206,7 @@
         ]
       ],
       "isin": null,
-      "checked": "2026-12-22"
+      "checked": "2026-12-23"
     },
     "brasile-rent3": {
       "payout_ratio": 0.5422,
@@ -2313,7 +2317,7 @@
         ]
       ],
       "isin": null,
-      "checked": "2026-12-22"
+      "checked": "2026-12-23"
     },
     "brasile-mglu3": {
       "payout_ratio": 0.22950001,
@@ -2340,7 +2344,7 @@
         ]
       ],
       "isin": null,
-      "checked": "2026-12-22"
+      "checked": "2026-12-23"
     },
     "india-icicibank": {
       "payout_ratio": 0.14739999,
@@ -2371,7 +2375,7 @@
         ]
       ],
       "isin": "INE090A01021",
-      "checked": "2026-12-22"
+      "checked": "2026-12-23"
     },
     "india-lt": {
       "payout_ratio": 0.2927,
@@ -2410,7 +2414,7 @@
         ]
       ],
       "isin": "INE214T01019",
-      "checked": "2026-12-22"
+      "checked": "2026-12-23"
     },
     "india-sunpharma": {
       "payout_ratio": 0.35009998,
@@ -2469,7 +2473,7 @@
         ]
       ],
       "isin": null,
-      "checked": "2026-12-22"
+      "checked": "2026-12-23"
     },
     "india-dixon": {
       "payout_ratio": 0.0396,
@@ -2500,7 +2504,7 @@
         ]
       ],
       "isin": null,
-      "checked": "2026-12-22"
+      "checked": "2026-12-23"
     },
     "india-pageind": {
       "payout_ratio": 0.8764,
@@ -2603,7 +2607,7 @@
         ]
       ],
       "isin": "INE761H01022",
-      "checked": "2026-12-22"
+      "checked": "2026-12-23"
     },
     "india-jublfood": {
       "payout_ratio": 0.2124,
@@ -2634,7 +2638,7 @@
         ]
       ],
       "isin": "INE797F01020",
-      "checked": "2026-12-22"
+      "checked": "2026-12-23"
     },
     "india-lalpathlab": {
       "payout_ratio": 0.45880002,
@@ -2717,7 +2721,7 @@
         ]
       ],
       "isin": null,
-      "checked": "2026-12-22"
+      "checked": "2026-12-23"
     },
     "india-kpittech": {
       "payout_ratio": 0.38439998,
@@ -2768,13 +2772,13 @@
         ]
       ],
       "isin": null,
-      "checked": "2026-12-22"
+      "checked": "2026-12-23"
     },
     "india-affle": {
       "payout_ratio": 0.0,
       "dividends": [],
       "isin": null,
-      "checked": "2026-12-22"
+      "checked": "2026-12-23"
     },
     "india-cdsl": {
       "payout_ratio": 0.528,
@@ -2809,13 +2813,13 @@
         ]
       ],
       "isin": null,
-      "checked": "2026-12-22"
+      "checked": "2026-12-23"
     },
     "india-kaynes": {
       "payout_ratio": 0.0,
       "dividends": [],
       "isin": null,
-      "checked": "2026-12-22"
+      "checked": "2026-12-23"
     },
     "india-relaxo": {
       "payout_ratio": 0.4685,
@@ -2846,7 +2850,7 @@
         ]
       ],
       "isin": null,
-      "checked": "2026-12-22"
+      "checked": "2026-12-23"
     },
     "thailandia-gulf": {
       "payout_ratio": 0.0,
@@ -2857,7 +2861,7 @@
         ]
       ],
       "isin": null,
-      "checked": "2026-12-22"
+      "checked": "2026-12-23"
     },
     "thailandia-scb": {
       "payout_ratio": 0.90169996,
@@ -2900,7 +2904,7 @@
         ]
       ],
       "isin": null,
-      "checked": "2026-12-22"
+      "checked": "2026-12-23"
     },
     "thailandia-scc": {
       "payout_ratio": 0.4376,
@@ -2959,7 +2963,7 @@
         ]
       ],
       "isin": null,
-      "checked": "2026-12-22"
+      "checked": "2026-12-23"
     },
     "thailandia-mint": {
       "payout_ratio": 0.4978,
@@ -2998,7 +3002,7 @@
         ]
       ],
       "isin": null,
-      "checked": "2026-12-22"
+      "checked": "2026-12-23"
     },
     "thailandia-hmpro": {
       "payout_ratio": 0.84440005,
@@ -3057,7 +3061,7 @@
         ]
       ],
       "isin": null,
-      "checked": "2026-12-22"
+      "checked": "2026-12-23"
     },
     "thailandia-tu": {
       "payout_ratio": 0.6098,
@@ -3116,7 +3120,7 @@
         ]
       ],
       "isin": null,
-      "checked": "2026-12-22"
+      "checked": "2026-12-23"
     },
     "thailandia-bch": {
       "payout_ratio": 0.8301,
@@ -3175,7 +3179,7 @@
         ]
       ],
       "isin": null,
-      "checked": "2026-12-22"
+      "checked": "2026-12-23"
     },
     "thailandia-com7": {
       "payout_ratio": 0.5116,
@@ -3210,7 +3214,7 @@
         ]
       ],
       "isin": null,
-      "checked": "2026-12-22"
+      "checked": "2026-12-23"
     },
     "thailandia-hana": {
       "payout_ratio": 0.6996,
@@ -3265,7 +3269,7 @@
         ]
       ],
       "isin": null,
-      "checked": "2026-12-22"
+      "checked": "2026-12-23"
     },
     "thailandia-cbg": {
       "payout_ratio": 0.7339,
@@ -3320,7 +3324,7 @@
         ]
       ],
       "isin": null,
-      "checked": "2026-12-22"
+      "checked": "2026-12-23"
     },
     "thailandia-mtc": {
       "payout_ratio": 0.082600005,
@@ -3351,7 +3355,7 @@
         ]
       ],
       "isin": null,
-      "checked": "2026-12-22"
+      "checked": "2026-12-23"
     },
     "thailandia-bem": {
       "payout_ratio": 0.6,
@@ -3386,7 +3390,7 @@
         ]
       ],
       "isin": null,
-      "checked": "2026-12-22"
+      "checked": "2026-12-23"
     },
     "vietnam-bid": {
       "payout_ratio": 0.20809999,
@@ -3409,7 +3413,7 @@
         ]
       ],
       "isin": null,
-      "checked": "2026-12-22"
+      "checked": "2026-12-23"
     },
     "vietnam-tcb": {
       "payout_ratio": 0.1734,
@@ -3428,7 +3432,7 @@
         ]
       ],
       "isin": null,
-      "checked": "2026-12-22"
+      "checked": "2026-12-23"
     },
     "vietnam-vhm": {
       "payout_ratio": 0.45119998,
@@ -3447,7 +3451,7 @@
         ]
       ],
       "isin": null,
-      "checked": "2026-12-22"
+      "checked": "2026-12-23"
     },
     "vietnam-vjc": {
       "payout_ratio": 0.0,
@@ -3478,7 +3482,7 @@
         ]
       ],
       "isin": null,
-      "checked": "2026-12-22"
+      "checked": "2026-12-23"
     },
     "vietnam-sab": {
       "payout_ratio": 1.4325,
@@ -3537,7 +3541,7 @@
         ]
       ],
       "isin": null,
-      "checked": "2026-12-22"
+      "checked": "2026-12-23"
     },
     "vietnam-gmd": {
       "payout_ratio": 0.3719,
@@ -3572,7 +3576,7 @@
         ]
       ],
       "isin": null,
-      "checked": "2026-12-22"
+      "checked": "2026-12-23"
     },
     "vietnam-ree": {
       "payout_ratio": 0.1966,
@@ -3603,7 +3607,7 @@
         ]
       ],
       "isin": null,
-      "checked": "2026-12-22"
+      "checked": "2026-12-23"
     },
     "vietnam-vhc": {
       "payout_ratio": 0.0,
@@ -3634,7 +3638,7 @@
         ]
       ],
       "isin": null,
-      "checked": "2026-12-22"
+      "checked": "2026-12-23"
     },
     "vietnam-frt": {
       "payout_ratio": 0.0,
@@ -3657,7 +3661,7 @@
         ]
       ],
       "isin": null,
-      "checked": "2026-12-22"
+      "checked": "2026-12-23"
     },
     "vietnam-dgw": {
       "payout_ratio": 0.4682,
@@ -3692,7 +3696,7 @@
         ]
       ],
       "isin": null,
-      "checked": "2026-12-22"
+      "checked": "2026-12-23"
     },
     "vietnam-imp": {
       "payout_ratio": 0.2882,
@@ -3727,7 +3731,7 @@
         ]
       ],
       "isin": null,
-      "checked": "2026-12-22"
+      "checked": "2026-12-23"
     },
     "vietnam-nlg": {
       "payout_ratio": 0.6139,
@@ -3770,7 +3774,7 @@
         ]
       ],
       "isin": null,
-      "checked": "2026-12-22"
+      "checked": "2026-12-23"
     },
     "polonia-pzu": {
       "payout_ratio": 0.6987,
@@ -3801,7 +3805,7 @@
         ]
       ],
       "isin": null,
-      "checked": "2026-12-22"
+      "checked": "2026-12-23"
     },
     "polonia-peo": {
       "payout_ratio": 0.85220003,
@@ -3832,7 +3836,7 @@
         ]
       ],
       "isin": null,
-      "checked": "2026-12-22"
+      "checked": "2026-12-23"
     },
     "polonia-ebp": {
       "payout_ratio": 0.9707,
@@ -3863,7 +3867,7 @@
         ]
       ],
       "isin": null,
-      "checked": "2026-12-22"
+      "checked": "2026-12-23"
     },
     "polonia-bft": {
       "payout_ratio": 0.3698,
@@ -3882,7 +3886,7 @@
         ]
       ],
       "isin": null,
-      "checked": "2026-12-22"
+      "checked": "2026-12-23"
     },
     "polonia-bdx": {
       "payout_ratio": 1.1199,
@@ -3921,7 +3925,7 @@
         ]
       ],
       "isin": null,
-      "checked": "2026-12-22"
+      "checked": "2026-12-23"
     },
     "polonia-acp": {
       "payout_ratio": 1.25,
@@ -3956,7 +3960,7 @@
         ]
       ],
       "isin": null,
-      "checked": "2026-12-22"
+      "checked": "2026-12-23"
     },
     "polonia-kru": {
       "payout_ratio": 0.4302,
@@ -3987,7 +3991,7 @@
         ]
       ],
       "isin": null,
-      "checked": "2026-12-22"
+      "checked": "2026-12-23"
     },
     "polonia-xtb": {
       "payout_ratio": 0.3366,
@@ -4018,7 +4022,7 @@
         ]
       ],
       "isin": null,
-      "checked": "2026-12-22"
+      "checked": "2026-12-23"
     },
     "polonia-car": {
       "payout_ratio": 0.0199,
@@ -4049,7 +4053,7 @@
         ]
       ],
       "isin": null,
-      "checked": "2026-12-22"
+      "checked": "2026-12-23"
     },
     "polonia-apr": {
       "payout_ratio": 0.0664,
@@ -4080,13 +4084,13 @@
         ]
       ],
       "isin": null,
-      "checked": "2026-12-22"
+      "checked": "2026-12-23"
     },
     "polonia-11b": {
       "payout_ratio": 0.0,
       "dividends": [],
       "isin": null,
-      "checked": "2026-12-22"
+      "checked": "2026-12-23"
     },
     "polonia-gpp": {
       "payout_ratio": 0.8219,
@@ -4113,7 +4117,7 @@
         ]
       ],
       "isin": null,
-      "checked": "2026-12-22"
+      "checked": "2026-12-23"
     },
     "brasile-bbas3": {
       "payout_ratio": 0.1089,
@@ -4284,7 +4288,7 @@
         ]
       ],
       "isin": null,
-      "checked": "2026-12-22"
+      "checked": "2026-12-23"
     },
     "brasile-bpac11": {
       "payout_ratio": null,
@@ -4359,7 +4363,7 @@
         ]
       ],
       "isin": null,
-      "checked": "2026-12-22"
+      "checked": "2026-12-23"
     },
     "brasile-b3sa3": {
       "payout_ratio": 0.6937,
@@ -4482,7 +4486,7 @@
         ]
       ],
       "isin": null,
-      "checked": "2026-12-22"
+      "checked": "2026-12-23"
     },
     "brasile-suzb3": {
       "payout_ratio": 0.1668,
@@ -4521,7 +4525,7 @@
         ]
       ],
       "isin": null,
-      "checked": "2026-12-22"
+      "checked": "2026-12-23"
     },
     "brasile-tots3": {
       "payout_ratio": 0.45069999,
@@ -4600,7 +4604,7 @@
         ]
       ],
       "isin": null,
-      "checked": "2026-12-22"
+      "checked": "2026-12-23"
     },
     "brasile-radl3": {
       "payout_ratio": 0.4078,
@@ -4723,7 +4727,7 @@
         ]
       ],
       "isin": null,
-      "checked": "2026-12-22"
+      "checked": "2026-12-23"
     },
     "brasile-lren3": {
       "payout_ratio": 0.6202,
@@ -4834,7 +4838,7 @@
         ]
       ],
       "isin": null,
-      "checked": "2026-12-22"
+      "checked": "2026-12-23"
     },
     "brasile-viva3": {
       "payout_ratio": 0.3172,
@@ -4877,7 +4881,7 @@
         ]
       ],
       "isin": null,
-      "checked": "2026-12-22"
+      "checked": "2026-12-23"
     },
     "brasile-slce3": {
       "payout_ratio": 1.0311,
@@ -4924,7 +4928,7 @@
         ]
       ],
       "isin": null,
-      "checked": "2026-12-22"
+      "checked": "2026-12-23"
     },
     "brasile-flry3": {
       "payout_ratio": 0.9089,
@@ -4995,7 +4999,7 @@
         ]
       ],
       "isin": null,
-      "checked": "2026-12-22"
+      "checked": "2026-12-23"
     },
     "brasile-intb3": {
       "payout_ratio": 0.6294,
@@ -5070,7 +5074,7 @@
         ]
       ],
       "isin": null,
-      "checked": "2026-12-22"
+      "checked": "2026-12-23"
     },
     "brasile-grnd3": {
       "payout_ratio": 2.3856,
@@ -5185,7 +5189,7 @@
         ]
       ],
       "isin": null,
-      "checked": "2026-12-22"
+      "checked": "2026-12-23"
     },
     "singapore-d05": {
       "payout_ratio": 0.8175,
@@ -5288,7 +5292,7 @@
         ]
       ],
       "isin": "FR001400LO86",
-      "checked": "2026-12-22"
+      "checked": "2026-12-23"
     },
     "singapore-o39": {
       "payout_ratio": 0.5072,
@@ -5347,7 +5351,7 @@
         ]
       ],
       "isin": null,
-      "checked": "2026-12-22"
+      "checked": "2026-12-23"
     },
     "singapore-u11": {
       "payout_ratio": 0.5437,
@@ -5406,7 +5410,7 @@
         ]
       ],
       "isin": "SG1J21887414",
-      "checked": "2026-12-22"
+      "checked": "2026-12-23"
     },
     "singapore-z74": {
       "payout_ratio": 0.59290004,
@@ -5457,7 +5461,7 @@
         ]
       ],
       "isin": null,
-      "checked": "2026-12-22"
+      "checked": "2026-12-23"
     },
     "singapore-s63": {
       "payout_ratio": 0.9882,
@@ -5552,7 +5556,7 @@
         ]
       ],
       "isin": "CNE100000F46",
-      "checked": "2026-12-22"
+      "checked": "2026-12-23"
     },
     "singapore-s68": {
       "payout_ratio": 0.6703,
@@ -5655,7 +5659,7 @@
         ]
       ],
       "isin": "SGXE20364795",
-      "checked": "2026-12-22"
+      "checked": "2026-12-23"
     },
     "singapore-c6l": {
       "payout_ratio": 0.7895,
@@ -5698,7 +5702,7 @@
         ]
       ],
       "isin": "LV0000101806",
-      "checked": "2026-12-22"
+      "checked": "2026-12-23"
     },
     "singapore-bn4": {
       "payout_ratio": 0.77629995,
@@ -5753,7 +5757,7 @@
         ]
       ],
       "isin": "IT0005667032",
-      "checked": "2026-12-22"
+      "checked": "2026-12-23"
     },
     "singapore-f34": {
       "payout_ratio": 0.4766,
@@ -5808,7 +5812,7 @@
         ]
       ],
       "isin": null,
-      "checked": "2026-12-22"
+      "checked": "2026-12-23"
     },
     "singapore-c38u": {
       "payout_ratio": 0.96349996,
@@ -5879,7 +5883,7 @@
         ]
       ],
       "isin": null,
-      "checked": "2026-12-22"
+      "checked": "2026-12-23"
     },
     "singapore-u96": {
       "payout_ratio": 0.7503,
@@ -5934,7 +5938,7 @@
         ]
       ],
       "isin": null,
-      "checked": "2026-12-22"
+      "checked": "2026-12-23"
     },
     "singapore-g13": {
       "payout_ratio": 1.5503999,
@@ -5985,7 +5989,7 @@
         ]
       ],
       "isin": null,
-      "checked": "2026-12-22"
+      "checked": "2026-12-23"
     },
     "singapore-v03": {
       "payout_ratio": 0.9271,
@@ -6044,7 +6048,7 @@
         ]
       ],
       "isin": "FR0014006PT9",
-      "checked": "2026-12-22"
+      "checked": "2026-12-23"
     },
     "singapore-c52": {
       "payout_ratio": 0.879,
@@ -6099,7 +6103,7 @@
         ]
       ],
       "isin": null,
-      "checked": "2026-12-22"
+      "checked": "2026-12-23"
     },
     "singapore-s58": {
       "payout_ratio": 0.36270002,
@@ -6130,7 +6134,7 @@
         ]
       ],
       "isin": "NO0010863285",
-      "checked": "2026-12-22"
+      "checked": "2026-12-23"
     },
     "singapore-c09": {
       "payout_ratio": 0.2756,
@@ -6181,7 +6185,7 @@
         ]
       ],
       "isin": null,
-      "checked": "2026-12-22"
+      "checked": "2026-12-23"
     },
     "singapore-bs6": {
       "payout_ratio": 0.4405,
@@ -6216,7 +6220,7 @@
         ]
       ],
       "isin": null,
-      "checked": "2026-12-22"
+      "checked": "2026-12-23"
     },
     "singapore-ov8": {
       "payout_ratio": 0.715,
@@ -6275,7 +6279,7 @@
         ]
       ],
       "isin": null,
-      "checked": "2026-12-22"
+      "checked": "2026-12-23"
     },
     "singapore-aiy": {
       "payout_ratio": 0.2592,
@@ -6378,7 +6382,7 @@
         ]
       ],
       "isin": "SE0007525738",
-      "checked": "2026-12-22"
+      "checked": "2026-12-23"
     },
     "singapore-bsl": {
       "payout_ratio": 0.8219,
@@ -6417,7 +6421,7 @@
         ]
       ],
       "isin": null,
-      "checked": "2026-12-22"
+      "checked": "2026-12-23"
     },
     "sudafrica-npn": {
       "payout_ratio": 0.051999997,
@@ -6448,7 +6452,7 @@
         ]
       ],
       "isin": null,
-      "checked": "2026-12-22"
+      "checked": "2026-12-23"
     },
     "sudafrica-fsr": {
       "payout_ratio": 0.7359,
@@ -6503,7 +6507,7 @@
         ]
       ],
       "isin": null,
-      "checked": "2026-12-22"
+      "checked": "2026-12-23"
     },
     "sudafrica-sbk": {
       "payout_ratio": 0.5392,
@@ -6558,7 +6562,7 @@
         ]
       ],
       "isin": null,
-      "checked": "2026-12-22"
+      "checked": "2026-12-23"
     },
     "sudafrica-cpi": {
       "payout_ratio": 0.5036,
@@ -6613,7 +6617,7 @@
         ]
       ],
       "isin": null,
-      "checked": "2026-12-22"
+      "checked": "2026-12-23"
     },
     "sudafrica-gfi": {
       "payout_ratio": 0.3034,
@@ -6672,7 +6676,7 @@
         ]
       ],
       "isin": null,
-      "checked": "2026-12-22"
+      "checked": "2026-12-23"
     },
     "sudafrica-mtn": {
       "payout_ratio": 0.51919997,
@@ -6699,7 +6703,7 @@
         ]
       ],
       "isin": "AU000000NOR1",
-      "checked": "2026-12-22"
+      "checked": "2026-12-23"
     },
     "sudafrica-shp": {
       "payout_ratio": 0.5375,
@@ -6758,7 +6762,7 @@
         ]
       ],
       "isin": null,
-      "checked": "2026-12-22"
+      "checked": "2026-12-23"
     },
     "sudafrica-slm": {
       "payout_ratio": 0.5424,
@@ -6793,7 +6797,7 @@
         ]
       ],
       "isin": null,
-      "checked": "2026-12-22"
+      "checked": "2026-12-23"
     },
     "sudafrica-val": {
       "payout_ratio": 0.18110001,
@@ -6852,7 +6856,7 @@
         ]
       ],
       "isin": null,
-      "checked": "2026-12-22"
+      "checked": "2026-12-23"
     },
     "sudafrica-bid": {
       "payout_ratio": 0.45720002,
@@ -6903,7 +6907,7 @@
         ]
       ],
       "isin": null,
-      "checked": "2026-12-22"
+      "checked": "2026-12-23"
     },
     "sudafrica-cls": {
       "payout_ratio": 0.6381,
@@ -6958,7 +6962,7 @@
         ]
       ],
       "isin": null,
-      "checked": "2026-12-22"
+      "checked": "2026-12-23"
     },
     "sudafrica-mrp": {
       "payout_ratio": 0.65,
@@ -7017,7 +7021,7 @@
         ]
       ],
       "isin": null,
-      "checked": "2026-12-22"
+      "checked": "2026-12-23"
     },
     "sudafrica-dsy": {
       "payout_ratio": 0.162,
@@ -7052,7 +7056,7 @@
         ]
       ],
       "isin": null,
-      "checked": "2026-12-22"
+      "checked": "2026-12-23"
     },
     "sudafrica-sol": {
       "payout_ratio": 0.0,
@@ -7087,7 +7091,7 @@
         ]
       ],
       "isin": null,
-      "checked": "2026-12-22"
+      "checked": "2026-12-23"
     },
     "sudafrica-bvt": {
       "payout_ratio": 0.5244,
@@ -7142,7 +7146,7 @@
         ]
       ],
       "isin": null,
-      "checked": "2026-12-22"
+      "checked": "2026-12-23"
     },
     "sudafrica-apn": {
       "payout_ratio": 0.4334,
@@ -7173,7 +7177,7 @@
         ]
       ],
       "isin": null,
-      "checked": "2026-12-22"
+      "checked": "2026-12-23"
     },
     "sudafrica-tbs": {
       "payout_ratio": 0.77919996,
@@ -7228,7 +7232,7 @@
         ]
       ],
       "isin": null,
-      "checked": "2026-12-22"
+      "checked": "2026-12-23"
     },
     "sudafrica-pik": {
       "payout_ratio": 6.2061,
@@ -7283,7 +7287,7 @@
         ]
       ],
       "isin": null,
-      "checked": "2026-12-22"
+      "checked": "2026-12-23"
     },
     "sudafrica-whl": {
       "payout_ratio": 0.7651,
@@ -7334,7 +7338,7 @@
         ]
       ],
       "isin": null,
-      "checked": "2026-12-22"
+      "checked": "2026-12-23"
     },
     "sudafrica-pph": {
       "payout_ratio": 0.33240002,
@@ -7365,7 +7369,7 @@
         ]
       ],
       "isin": null,
-      "checked": "2026-12-22"
+      "checked": "2026-12-23"
     },
     "australia-bhp": {
       "payout_ratio": 0.6704,
@@ -7424,7 +7428,7 @@
         ]
       ],
       "isin": null,
-      "checked": "2026-12-22"
+      "checked": "2026-12-23"
     },
     "australia-cba": {
       "payout_ratio": 0.7596,
@@ -7483,7 +7487,7 @@
         ]
       ],
       "isin": null,
-      "checked": "2026-12-22"
+      "checked": "2026-12-23"
     },
     "australia-csl": {
       "payout_ratio": 0.45119998,
@@ -7542,7 +7546,7 @@
         ]
       ],
       "isin": null,
-      "checked": "2026-12-22"
+      "checked": "2026-12-23"
     },
     "australia-wbc": {
       "payout_ratio": 0.7743,
@@ -7601,7 +7605,7 @@
         ]
       ],
       "isin": null,
-      "checked": "2026-12-22"
+      "checked": "2026-12-23"
     },
     "australia-nab": {
       "payout_ratio": 0.8582,
@@ -7660,7 +7664,7 @@
         ]
       ],
       "isin": null,
-      "checked": "2026-12-22"
+      "checked": "2026-12-23"
     },
     "australia-anz": {
       "payout_ratio": 0.6937,
@@ -7715,7 +7719,7 @@
         ]
       ],
       "isin": null,
-      "checked": "2026-12-22"
+      "checked": "2026-12-23"
     },
     "australia-wes": {
       "payout_ratio": 0.84059995,
@@ -7774,10 +7778,10 @@
         ]
       ],
       "isin": null,
-      "checked": "2026-12-22"
+      "checked": "2026-12-23"
     },
     "australia-mqg": {
-      "payout_ratio": 0.6699,
+      "payout_ratio": null,
       "dividends": [
         [
           "2020-11-16",
@@ -7833,7 +7837,7 @@
         ]
       ],
       "isin": null,
-      "checked": "2026-12-22"
+      "checked": "2026-12-23"
     },
     "australia-wow": {
       "payout_ratio": 0.97300005,
@@ -7892,7 +7896,7 @@
         ]
       ],
       "isin": null,
-      "checked": "2026-12-22"
+      "checked": "2026-12-23"
     },
     "australia-fmg": {
       "payout_ratio": 0.86620003,
@@ -7947,7 +7951,7 @@
         ]
       ],
       "isin": null,
-      "checked": "2026-12-22"
+      "checked": "2026-12-23"
     },
     "australia-jbh": {
       "payout_ratio": 0.70519996,
@@ -8006,7 +8010,7 @@
         ]
       ],
       "isin": null,
-      "checked": "2026-12-22"
+      "checked": "2026-12-23"
     },
     "australia-brg": {
       "payout_ratio": 0.4043,
@@ -8065,13 +8069,13 @@
         ]
       ],
       "isin": null,
-      "checked": "2026-12-22"
+      "checked": "2026-12-23"
     },
     "australia-lyc": {
       "payout_ratio": 0.0,
       "dividends": [],
       "isin": null,
-      "checked": "2026-12-22"
+      "checked": "2026-12-23"
     },
     "australia-qan": {
       "payout_ratio": 0.4296,
@@ -8094,7 +8098,7 @@
         ]
       ],
       "isin": null,
-      "checked": "2026-12-22"
+      "checked": "2026-12-23"
     },
     "australia-twe": {
       "payout_ratio": 0.72440004,
@@ -8153,7 +8157,7 @@
         ]
       ],
       "isin": null,
-      "checked": "2026-12-22"
+      "checked": "2026-12-23"
     },
     "australia-dmp": {
       "payout_ratio": 1.2126,
@@ -8208,7 +8212,7 @@
         ]
       ],
       "isin": null,
-      "checked": "2026-12-22"
+      "checked": "2026-12-23"
     },
     "australia-sek": {
       "payout_ratio": 0.60150003,
@@ -8263,7 +8267,7 @@
         ]
       ],
       "isin": null,
-      "checked": "2026-12-22"
+      "checked": "2026-12-23"
     },
     "australia-rhc": {
       "payout_ratio": 0.6075,
@@ -8318,7 +8322,7 @@
         ]
       ],
       "isin": null,
-      "checked": "2026-12-22"
+      "checked": "2026-12-23"
     },
     "australia-pls": {
       "payout_ratio": 0.0,
@@ -8337,7 +8341,7 @@
         ]
       ],
       "isin": null,
-      "checked": "2026-12-22"
+      "checked": "2026-12-23"
     },
     "australia-flt": {
       "payout_ratio": 0.5899,
@@ -8372,7 +8376,7 @@
         ]
       ],
       "isin": null,
-      "checked": "2026-12-22"
+      "checked": "2026-12-23"
     }
   }
 }
